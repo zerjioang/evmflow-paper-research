@@ -1,0 +1,46 @@
+{
+  "tool1_name": "evmlisa-sound",
+  "tool2_name": "evmflow",
+  "constructor": {
+    "tool1_edges": 2,
+    "tool2_edges": 2,
+    "tool1_blocks": 3,
+    "tool2_blocks": 3,
+    "tool1_dead_blocks": 0,
+    "matched_edges": 2,
+    "spurious_edges": 0,
+    "missing_edges": 0,
+    "precision": 1,
+    "recall": 1,
+    "f1_score": 1,
+    "jaccard": 1
+  },
+  "runtime": {
+    "tool1_edges": 24,
+    "tool2_edges": 62,
+    "tool1_blocks": 25,
+    "tool2_blocks": 58,
+    "tool1_dead_blocks": 5,
+    "matched_edges": 24,
+    "spurious_edges": 38,
+    "missing_edges": 0,
+    "precision": 0.3870967741935484,
+    "recall": 1,
+    "f1_score": 0.5581395348837209,
+    "jaccard": 0.3870967741935484
+  },
+  "aggregated": {
+    "tool1_edges": 26,
+    "tool2_edges": 64,
+    "tool1_blocks": 28,
+    "tool2_blocks": 61,
+    "tool1_dead_blocks": 5,
+    "matched_edges": 26,
+    "spurious_edges": 38,
+    "missing_edges": 0,
+    "precision": 0.40625,
+    "recall": 1,
+    "f1_score": 0.5777777777777777,
+    "jaccard": 0.40625
+  }
+}

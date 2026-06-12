@@ -1,0 +1,131 @@
+{
+  "contract": "reentrancy_dao",
+  "source": "evmlisa",
+  "sound": true,
+  "constructor": {
+    "blocks": 3,
+    "edges": 2,
+    "dead_blocks": 0,
+    "edge_list": [
+      {
+        "source": 0,
+        "target": 10,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 0,
+        "target": 15,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      }
+    ]
+  },
+  "runtime": {
+    "blocks": 15,
+    "edges": 14,
+    "dead_blocks": 3,
+    "edge_list": [
+      {
+        "source": 0,
+        "target": 12,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 12,
+        "target": 64,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 12,
+        "target": 81,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 64,
+        "target": 102,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 64,
+        "target": 75,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 81,
+        "target": 87,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 81,
+        "target": 92,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 92,
+        "target": 112,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 102,
+        "target": 340,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 112,
+        "target": 336,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 112,
+        "target": 189,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 189,
+        "target": 262,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 189,
+        "target": 267,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 267,
+        "target": 335,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      }
+    ]
+  }
+}

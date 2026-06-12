@@ -1,0 +1,376 @@
+{
+  "contract": "arbitrary_location_write_simple",
+  "source": "evmlisa",
+  "sound": true,
+  "constructor": {
+    "blocks": 15,
+    "edges": 15,
+    "dead_blocks": 3,
+    "edge_list": [
+      {
+        "source": 0,
+        "target": 16,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 0,
+        "target": 11,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 16,
+        "target": 65,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 16,
+        "target": 44,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 44,
+        "target": 64,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 64,
+        "target": 158,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 65,
+        "target": 158,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 158,
+        "target": 183,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 183,
+        "target": 189,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 189,
+        "target": 198,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 189,
+        "target": 217,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 217,
+        "target": 235,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 235,
+        "target": 240,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 240,
+        "target": 249,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 240,
+        "target": 265,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      }
+    ]
+  },
+  "runtime": {
+    "blocks": 37,
+    "edges": 36,
+    "dead_blocks": 5,
+    "edge_list": [
+      {
+        "source": 0,
+        "target": 12,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 12,
+        "target": 64,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 12,
+        "target": 100,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 64,
+        "target": 75,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 64,
+        "target": 155,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 75,
+        "target": 178,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 75,
+        "target": 86,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 86,
+        "target": 97,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 86,
+        "target": 201,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 100,
+        "target": 112,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 100,
+        "target": 107,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 112,
+        "target": 246,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 155,
+        "target": 162,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 155,
+        "target": 167,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 167,
+        "target": 299,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 178,
+        "target": 185,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 178,
+        "target": 190,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 190,
+        "target": 344,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 201,
+        "target": 208,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 201,
+        "target": 213,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 213,
+        "target": 461,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 246,
+        "target": 260,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 246,
+        "target": 265,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 265,
+        "target": 279,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 265,
+        "target": 281,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 299,
+        "target": 320,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 299,
+        "target": 315,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 320,
+        "target": 508,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 344,
+        "target": 436,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 344,
+        "target": 431,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 508,
+        "target": 547,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 508,
+        "target": 521,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 521,
+        "target": 552,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 552,
+        "target": 557,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 557,
+        "target": 582,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 557,
+        "target": 566,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      }
+    ]
+  }
+}

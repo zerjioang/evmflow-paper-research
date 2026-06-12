@@ -1,0 +1,54 @@
+digraph CFG {
+	labelloc = "t";
+	fontsize = 16;
+
+	graph [fontname="JetBrains Mono"];
+	node [shape=record, style="filled", fontname="JetBrains Mono"];
+	edge [fontname="JetBrains Mono"];
+
+	start [
+		label="START",
+		fontname="Courier New,Product Sans",
+		shape="invhouse",
+		style="filled",
+		color="#519dfc",
+		fillcolor="#c2ddff"
+	];
+
+	start -> block_0x0000 [label="entrypoint"];
+  block_0x0000 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0000</B></TD></TR><tr><td align="left">0x0004 mstore(0x40, 0x60)</td></tr>
+<tr><td align="left">0x0005 let msgSender1 := caller()</td></tr>
+<tr><td align="left">0x000C let exp1 := exp(0x0100, 0x00) // exp = 0x1</td></tr>
+<tr><td align="left">0x000E let slot_1 := sload(0x00)</td></tr>
+<tr><td align="left">0x0025 let mul_1 := mul(mul_1, exp1) // mul = 0xffffffffffffffffffffffffffffffffffffffff</td></tr>
+<tr><td align="left">0x0026 let not_1 := not(mul_1)</td></tr>
+<tr><td align="left">0x0027 let and_1 := and(not_1, and_1)</td></tr>
+<tr><td align="left">0x003F let and_2 := and(0xffffffffffffffffffffffffffffffffffffffff, msgSender1)</td></tr>
+<tr><td align="left">0x0040 let mul_2 := mul(msgSender1, exp1)</td></tr>
+<tr><td align="left">0x0041 let or_1 := or(msgSender1, and_1)</td></tr>
+<tr><td align="left">0x0043 sstore(0x00, or_1)</td></tr>
+<tr><td align="left">0x0045 let callvalue_1 := callvalue()</td></tr>
+<tr><td align="left">0x0046 let zero_1 := iszero(callvalue_1)</td></tr>
+<tr><td align="left">0x004A if zero_1 { // jump_label_0x004f</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x004F [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x004F</B></TD></TR><tr><td align="left">0x004F jump_label_0x4f:</td></tr>
+<tr><td align="left">0x0059 codecopy(0x00, 0x005e, 0x04cf) // copy=constructor code</td></tr>
+<tr><td align="left">0x005C return(0x00, 0x04cf) // return=0x60606040...</td></tr>
+<tr><td align="left">0x005D</td><td align="left"><b>STOP</b></td><td align="left" color="grey"><i>// unreachable</i></td></tr></TABLE>
+    >, shape=box, color="green", fillcolor="#a8ff82"];
+  block_0x004B [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x004B</B></TD></TR><tr><td align="left">0x004E revert(0x00, 0x00) // empty</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#ff6380"];
+
+          block_0x0000 -> block_0x004F[label = "true", color = "green"];
+
+          block_0x0000 -> block_0x004B[label = "false", color = "red"];
+
+}

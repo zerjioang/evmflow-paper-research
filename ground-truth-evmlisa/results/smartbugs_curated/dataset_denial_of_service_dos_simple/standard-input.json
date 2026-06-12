@@ -1,0 +1,19 @@
+{
+  "language": "Solidity",
+  "settings": {
+    "outputSelection": {
+      "*": {
+        "*": [
+          "abi",
+          "evm.bytecode",
+          "evm.deployedBytecode"
+        ]
+      }
+    }
+  },
+  "sources": {
+    "dos_simple.sol": {
+      "content": "/*\n * @source: https://github.com/SmartContractSecurity/SWC-registry/blob/master/test_cases/dos_gas_limit/dos_simple.sol\n * @author: -\n * @vulnerable_at_lines: 17,18\n */\n\n\npragma solidity ^0.4.25;\n\ncontract DosOneFunc {\n\n    address[] listAddresses;\n\n    function ifillArray() public returns (bool){\n        if(listAddresses.length\u003c1500) {\n            // \u003cyes\u003e \u003creport\u003e DENIAL_OF_SERVICE\n            for(uint i=0;i\u003c350;i++) {\n                listAddresses.push(msg.sender);\n            }\n            return true;\n\n        } else {\n            listAddresses = new address[](0);\n            return false;\n        }\n    }\n}\n"
+    }
+  }
+}

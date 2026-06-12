@@ -1,0 +1,19 @@
+{
+  "chain": "demo",
+  "address": "dataset_reentrancy_0xbe4041d55db380c5ae9d4a9b9703f1ed4e7e3888",
+  "contract_name": "0xbe4041d55db380c5ae9d4a9b9703f1ed4e7e3888",
+  "compiler_version": "0.4.19",
+  "optimization_used": false,
+  "runs": 0,
+  "evm_version": "london",
+  "license_type": "Unknown",
+  "constructor_arguments": "",
+  "proxy": false,
+  "implementation": "",
+  "creation_tx_hash": "",
+  "bytecode_hash": "",
+  "source_files": [
+    "0xbe4041d55db380c5ae9d4a9b9703f1ed4e7e3888.sol"
+  ],
+  "downloaded_at": "2026-06-08T17:42:16Z"
+}

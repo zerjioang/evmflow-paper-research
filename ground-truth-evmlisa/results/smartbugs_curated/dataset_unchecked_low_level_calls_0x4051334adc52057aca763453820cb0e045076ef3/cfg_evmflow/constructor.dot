@@ -1,0 +1,44 @@
+digraph CFG {
+	labelloc = "t";
+	fontsize = 16;
+
+	graph [fontname="JetBrains Mono"];
+	node [shape=record, style="filled", fontname="JetBrains Mono"];
+	edge [fontname="JetBrains Mono"];
+
+	start [
+		label="START",
+		fontname="Courier New,Product Sans",
+		shape="invhouse",
+		style="filled",
+		color="#519dfc",
+		fillcolor="#c2ddff"
+	];
+
+	start -> block_0x0000 [label="entrypoint"];
+  block_0x0000 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0000</B></TD></TR><tr><td align="left">0x0004 mstore(0x40, 0x80)</td></tr>
+<tr><td align="left">0x0005 let callvalue_1 := callvalue()</td></tr>
+<tr><td align="left">0x0007 let zero_1 := iszero(callvalue_1)</td></tr>
+<tr><td align="left">0x000B if zero_1 { // jump_label_0x0010</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x000C [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x000C</B></TD></TR><tr><td align="left">0x000F revert(0x00, 0x00) // empty</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#ff6380"];
+  block_0x0010 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0010</B></TD></TR><tr><td align="left">0x0010 jump_label_0x10:</td></tr>
+<tr><td align="left">0x001B codecopy(0x00, 0x0020, 0x02d8) // copy=constructor code</td></tr>
+<tr><td align="left">0x001E return(0x00, 0x02d8) // return=0x60806040...</td></tr>
+<tr><td align="left">0x001F</td><td align="left"><b>STOP</b></td><td align="left" color="grey"><i>// unreachable</i></td></tr></TABLE>
+    >, shape=box, color="green", fillcolor="#a8ff82"];
+
+          block_0x0000 -> block_0x0010[label = "true", color = "green"];
+
+          block_0x0000 -> block_0x000C[label = "false", color = "red"];
+
+}

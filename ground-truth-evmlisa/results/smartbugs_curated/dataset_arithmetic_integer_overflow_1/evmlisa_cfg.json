@@ -1,0 +1,75 @@
+{
+  "contract": "integer_overflow_1",
+  "source": "evmlisa",
+  "sound": false,
+  "constructor": {
+    "blocks": 3,
+    "edges": 2,
+    "dead_blocks": 0,
+    "edge_list": [
+      {
+        "source": 0,
+        "target": 19,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 0,
+        "target": 14,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      }
+    ]
+  },
+  "runtime": {
+    "blocks": 7,
+    "edges": 6,
+    "dead_blocks": 1,
+    "edge_list": [
+      {
+        "source": 0,
+        "target": 55,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 0,
+        "target": 61,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 61,
+        "target": 66,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 61,
+        "target": 71,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 71,
+        "target": 117,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      },
+      {
+        "source": 117,
+        "target": 134,
+        "edge_type": "unconditional",
+        "source_pc": 0,
+        "target_pc": 0
+      }
+    ]
+  }
+}

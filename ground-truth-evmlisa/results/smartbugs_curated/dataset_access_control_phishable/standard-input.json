@@ -1,0 +1,19 @@
+{
+  "language": "Solidity",
+  "settings": {
+    "outputSelection": {
+      "*": {
+        "*": [
+          "abi",
+          "evm.bytecode",
+          "evm.deployedBytecode"
+        ]
+      }
+    }
+  },
+  "sources": {
+    "phishable.sol": {
+      "content": "/*\n * @source: https://github.com/sigp/solidity-security-blog\n * @author: -\n * @vulnerable_at_lines: 20\n */\n\n pragma solidity ^0.4.22;\n\n contract Phishable {\n    address public owner;\n\n    constructor (address _owner) {\n        owner = _owner;\n    }\n\n    function () public payable {} // collect ether\n\n    function withdrawAll(address _recipient) public {\n        // \u003cyes\u003e \u003creport\u003e ACCESS_CONTROL\n        require(tx.origin == owner);\n        _recipient.transfer(this.balance);\n    }\n}\n"
+    }
+  }
+}

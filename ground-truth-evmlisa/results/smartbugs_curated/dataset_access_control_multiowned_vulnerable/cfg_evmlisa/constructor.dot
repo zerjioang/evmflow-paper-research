@@ -1,0 +1,9 @@
+digraph CFG {
+	rankdir=TB;
+	0->16[ color="#B70000" ];
+	0->11[ color="#B70000" ];
+	0 [ fillcolor="#D3D3D3", label="Entry point 0\n- - - - - - - - - - - -\n0: DUP1\l1: PUSH1 0x40\l3: MSTORE\l4: CALLVALUE\l5: DUP1\l6: ISZERO\l7: PUSH2 0x0010\l10: JUMPI\l", shape=box, style=filled ];
+	11 [ fillcolor="#EF8683", label="11: PUSH1 0x00\l13: DUP1\l14: REVERT\l", shape=box, style=filled ];
+	16 [ fillcolor="#A6EC99", label="16: POP\l17: CALLER\l18: PUSH1 0x00\l20: DUP1\l21: PUSH2 0x0100\l24: EXP\l25: DUP2\l26: SLOAD\l27: DUP2\l28: PUSH20 0xffffffffffffffffffffffffffffffffffffffff\l49: MUL\l50: NOT\l51: AND\l52: SWAP1\l53: DUP4\l54: PUSH20 0xffffffffffffffffffffffffffffffffffffffff\l75: AND\l76: MUL\l77: OR\l78: SWAP1\l79: SSTORE\l80: POP\l81: PUSH1 0x00\l83: DUP1\l84: SWAP1\l85: SLOAD\l86: SWAP1\l87: PUSH2 0x0100\l90: EXP\l91: SWAP1\l92: DIV\l93: PUSH20 0xffffffffffffffffffffffffffffffffffffffff\l114: AND\l115: PUSH1 0x01\l117: PUSH1 0x00\l119: DUP1\l120: PUSH1 0x00\l122: SWAP1\l123: SLOAD\l124: SWAP1\l125: PUSH2 0x0100\l128: EXP\l129: SWAP1\l130: DIV\l131: PUSH20 0xffffffffffffffffffffffffffffffffffffffff\l152: AND\l153: PUSH20 0xffffffffffffffffffffffffffffffffffffffff\l174: AND\l175: PUSH20 0xffffffffffffffffffffffffffffffffffffffff\l196: AND\l197: DUP2\l198: MSTORE\l199: PUSH1 0x20\l201: ADD\l202: SWAP1\l203: DUP2\l204: MSTORE\l205: PUSH1 0x20\l207: ADD\l208: PUSH1 0x00\l210: SHA3\l211: PUSH1 0x00\l213: PUSH2 0x0100\l216: EXP\l217: DUP2\l218: SLOAD\l219: DUP2\l220: PUSH20 0xffffffffffffffffffffffffffffffffffffffff\l241: MUL\l242: NOT\l243: AND\l244: SWAP1\l245: DUP4\l246: PUSH20 0xffffffffffffffffffffffffffffffffffffffff\l267: AND\l268: MUL\l269: OR\l270: SWAP1\l271: SSTORE\l272: POP\l273: PUSH2 0x05a9\l276: DUP1\l277: PUSH2 0x0120\l280: PUSH1 0x00\l282: CODECOPY\l283: PUSH1 0x00\l285: RETURN\l", shape=box, style=filled ];
+
+}

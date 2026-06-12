@@ -1,0 +1,19 @@
+digraph CFG {
+	rankdir=TB;
+	0->10[ color="#B70000" ];
+	0->15[ color="#B70000" ];
+	15->43[ color="#000000" ];
+	43->44[ color="#000000" ];
+	44->109[ color="#000000" ];
+	109->174[ color="#000000" ];
+	174->176[ color="#000000" ];
+	0 [ fillcolor="#D3D3D3", label="Entry point 0\n- - - - - - - - - - - -\n0: PUSH1 0x60\l2: BLOCKHASH\l3: MSTORE\l4: CALLVALUE\l5: ISZERO\l6: PUSH2 0x000f\l9: JUMPI\l", shape=box, style=filled ];
+	10 [ fillcolor="#EF8683", label="10: PUSH1 0x00\l12: DUP1\l13: REVERT\l", shape=box, style=filled ];
+	109 [ fillcolor="#D3D3D3", label="109: JUMPDEST\l110: DUP1\l111: PUSH1 0x00\l113: DUP1\l114: PUSH2 0x0100\l117: EXP\l118: DUP2\l119: SLOAD\l120: DUP2\l121: PUSH20 0xffffffffffffffffffffffffffffffffffffffff\l142: MUL\l143: NOT\l144: AND\l145: SWAP1\l146: DUP4\l147: PUSH20 0xffffffffffffffffffffffffffffffffffffffff\l168: AND\l169: MUL\l170: OR\l171: SWAP1\l172: SSTORE\l173: POP\l", shape=box, style=filled ];
+	15 [ fillcolor="#D3D3D3", label="15: PUSH1 0x40\l17: MLOAD\l18: PUSH1 0x20\l20: DUP1\l21: PUSH2 0x20e9\l24: DUP4\l25: CODECOPY\l26: DUP2\l27: ADD\l28: PUSH1 0x40\l30: MSTORE\l31: DUP1\l32: DUP1\l33: MLOAD\l34: SWAP1\l35: PUSH1 0x20\l37: ADD\l38: SWAP1\l39: SWAP2\l40: SWAP1\l41: POP\l42: POP\l", shape=box, style=filled ];
+	174 [ fillcolor="#D3D3D3", label="174: JUMPDEST\l175: POP\l", shape=box, style=filled ];
+	176 [ fillcolor="#A6EC99", label="176: JUMPDEST\l177: PUSH2 0x2029\l180: DUP1\l181: PUSH2 0x00c0\l184: PUSH1 0x00\l186: CODECOPY\l187: PUSH1 0x00\l189: RETURN\l", shape=box, style=filled ];
+	43 [ fillcolor="#D3D3D3", label="43: JUMPDEST\l", shape=box, style=filled ];
+	44 [ fillcolor="#D3D3D3", label="44: JUMPDEST\l45: CALLER\l46: PUSH1 0x00\l48: DUP1\l49: PUSH2 0x0100\l52: EXP\l53: DUP2\l54: SLOAD\l55: DUP2\l56: PUSH20 0xffffffffffffffffffffffffffffffffffffffff\l77: MUL\l78: NOT\l79: AND\l80: SWAP1\l81: DUP4\l82: PUSH20 0xffffffffffffffffffffffffffffffffffffffff\l103: AND\l104: MUL\l105: OR\l106: SWAP1\l107: SSTORE\l108: POP\l", shape=box, style=filled ];
+
+}

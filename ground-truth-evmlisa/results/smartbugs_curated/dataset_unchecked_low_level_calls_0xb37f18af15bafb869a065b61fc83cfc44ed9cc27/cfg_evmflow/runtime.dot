@@ -1,0 +1,441 @@
+digraph CFG {
+	labelloc = "t";
+	fontsize = 16;
+
+	graph [fontname="JetBrains Mono"];
+	node [shape=record, style="filled", fontname="JetBrains Mono"];
+	edge [fontname="JetBrains Mono"];
+
+	start [
+		label="START",
+		fontname="Courier New,Product Sans",
+		shape="invhouse",
+		style="filled",
+		color="#519dfc",
+		fillcolor="#c2ddff"
+	];
+
+	start -> block_0x0000 [label="entrypoint"];
+  block_0x00AE [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x00AE</B></TD></TR><tr><td align="left">0x00AE jump_label_0xae:</td></tr>
+<tr><td align="left">0x00AF let callvalue_2 := callvalue()</td></tr>
+<tr><td align="left">0x00B1 let zero_4 := iszero(callvalue_2)</td></tr>
+<tr><td align="left">0x00B5 if zero_4 { // jump_label_0x00ba</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x00C3 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x00C3</B></TD></TR><tr><td align="left">0x00C3 jump_label_0xc3:</td></tr>
+<tr><td align="left">0x00C6 let fmPtr_1 := mload(0x40) // fmPtr_1</td></tr>
+<tr><td align="left">0x00CA mstore(fmPtr_1, slot_121)</td></tr>
+<tr><td align="left">0x00CD let add_5 := add(0x20, fmPtr_1) // add=0xa0</td></tr>
+<tr><td align="left">0x00D3 let fmPtr_2 := mload(0x40) // fmPtr_1</td></tr>
+<tr><td align="left">0x00D6 let sub_2 := sub(add_5, fmPtr_1) // sub=0x20</td></tr>
+<tr><td align="left">0x00D8 return(fmPtr_1, sub_2) // return=slot_121</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#a8ff82"];
+  block_0x00E1 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x00E1</B></TD></TR><tr><td align="left">0x00E4 revert(0x00, 0x00) // empty</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#ff6380"];
+  block_0x0147 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0147</B></TD></TR><tr><td align="left">0x0147 jump_label_0x147:</td></tr>
+<tr><td align="left">0x0148 let callvalue_5 := callvalue()</td></tr>
+<tr><td align="left">0x014A let zero_9 := iszero(callvalue_5)</td></tr>
+<tr><td align="left">0x014E if zero_9 { // jump_label_0x0153</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x01EF [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x01EF</B></TD></TR><tr><td align="left">0x01EF jump_label_0x1ef:</td></tr>
+<tr><td align="left">0x01F0 let msgSender6 := caller()</td></tr>
+<tr><td align="left">0x0206 let and_21 := and(0xffffffffffffffffffffffffffffffffffffffff, msgSender6)</td></tr>
+<tr><td align="left">0x020D let zero_17 := iszero(balance_1)</td></tr>
+<tr><td align="left">0x020E let mul_2 := mul(zero_17, 0x08fc)</td></tr>
+<tr><td align="left">0x0212 let fmPtr_9 := mload(0x40) // fmPtr_1</td></tr>
+<tr><td align="left">0x0217 let fmPtr_10 := mload(0x40) // fmPtr_1</td></tr>
+<tr><td align="left">0x021A let sub_7 := sub(fmPtr_1, fmPtr_1) // sub=0x0</td></tr>
+<tr><td align="left">0x021F let call_3_success := call(mul_2, msgSender6, balance_1, fmPtr_1, sub_7, fmPtr_1, 0x00)</td></tr>
+<tr><td align="left">0x0225 let zero_18 := iszero(call_3_success)</td></tr>
+<tr><td align="left">0x0227 let zero_19 := iszero(zero_18)</td></tr>
+<tr><td align="left">0x022B if call_3_success { // jump_label_0x0235</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0235 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0235</B></TD></TR><tr><td align="left">0x0235 jump_label_0x235:</td></tr>
+<tr><td align="left">0x0238 jump(0x02ba) // jump_label_0X02BA:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x02BC [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x02BC</B></TD></TR><tr><td align="left">0x02BC jump_label_0x2bc:</td></tr>
+<tr><td align="left">0x02C1 let slot_6 := sload(0x00)</td></tr>
+<tr><td align="left">0x02C6 let exp3 := exp(0x0100, 0x00) // exp = 0x1</td></tr>
+<tr><td align="left">0x02C8 let div4 := div(slot_172, exp3)</td></tr>
+<tr><td align="left">0x02DE let and_8 := and(0xffffffffffffffffffffffffffffffffffffffff, div4)</td></tr>
+<tr><td align="left">0x02E0 jump(0x0105) // jump_label_0X0105:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x02E1 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x02E1</B></TD></TR><tr><td align="left">0x02E1 jump_label_0x2e1:</td></tr>
+<tr><td align="left">0x02E6 let slot_7 := sload(0x00)</td></tr>
+<tr><td align="left">0x02EB let exp4 := exp(0x0100, 0x00) // exp = 0x1</td></tr>
+<tr><td align="left">0x02ED let div5 := div(slot_212, exp4)</td></tr>
+<tr><td align="left">0x0303 let and_12 := and(0xffffffffffffffffffffffffffffffffffffffff, div5)</td></tr>
+<tr><td align="left">0x0319 let and_13 := and(0xffffffffffffffffffffffffffffffffffffffff, div5)</td></tr>
+<tr><td align="left">0x031A let msgSender3 := caller()</td></tr>
+<tr><td align="left">0x0330 let and_14 := and(0xffffffffffffffffffffffffffffffffffffffff, msgSender3)</td></tr>
+<tr><td align="left">0x0331 let eq8 := eq(msgSender3, div5)</td></tr>
+<tr><td align="left">0x0332 let zero_10 := iszero(eq8)</td></tr>
+<tr><td align="left">0x0333 let zero_11 := iszero(zero_10)</td></tr>
+<tr><td align="left">0x0337 if eq8 { // jump_label_0x033c</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x000D [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x000D</B></TD></TR><tr><td align="left">0x000F let calldata_1 := calldataload(0x00)</td></tr>
+<tr><td align="left">0x002F let function_selector := div(calldata_1, 0x0100000000000000000000000000000000000000000000000000000000)</td></tr>
+<tr><td align="left">0x0035 let and_1 := and(0xffffffff, function_selector)</td></tr>
+<tr><td align="left">0x003C let eq1 := eq(0x2e1a7d4d, function_selector)</td></tr>
+<tr><td align="left">0x0040 if eq1 { // jump_label_0x0081</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x00B6 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x00B6</B></TD></TR><tr><td align="left">0x00B9 revert(0x00, 0x00) // empty</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#ff6380"];
+  block_0x0153 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0153</B></TD></TR><tr><td align="left">0x0153 jump_label_0x153:</td></tr>
+<tr><td align="left">0x015B let dataLen3 := calldatasize()</td></tr>
+<tr><td align="left">0x015C let calldata_args_length_4 := sub(dataLen3, 0x04)</td></tr>
+<tr><td align="left">0x015E let add_7 := add(0x04, calldata_args_length_4)</td></tr>
+<tr><td align="left">0x0162 let args_0 := calldataload(0x04)</td></tr>
+<tr><td align="left">0x0178 let and_11 := and(0xffffffffffffffffffffffffffffffffffffffff, args_0)</td></tr>
+<tr><td align="left">0x017C let add_8 := add(0x20, 0x04) // add=0x24</td></tr>
+<tr><td align="left">0x0182 let args_1 := calldataload(add_8)</td></tr>
+<tr><td align="left">0x0186 let add_9 := add(0x20, add_8) // add=0x44</td></tr>
+<tr><td align="left">0x0191 jump(0x02e1) // jump_label_0X02E1:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x029A [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x029A</B></TD></TR><tr><td align="left">0x029A jump_label_0x29a:</td></tr>
+<tr><td align="left">0x029E let contractAddr1 := address()</td></tr>
+<tr><td align="left">0x02B4 let and_16 := and(0xffffffffffffffffffffffffffffffffffffffff, contractAddr1)</td></tr>
+<tr><td align="left">0x02B5 let balance_1 := balance(contractAddr1)</td></tr>
+<tr><td align="left">0x02B9 jump(0x0194) // jump_label_0X0194:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0089 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0089</B></TD></TR><tr><td align="left">0x008C revert(0x00, 0x00) // empty</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#ff6380"];
+  block_0x00F8 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x00F8</B></TD></TR><tr><td align="left">0x00FB revert(0x00, 0x00) // empty</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#ff6380"];
+  block_0x01EB [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x01EB</B></TD></TR><tr><td align="left">0x01EE revert(0x00, 0x00) // empty</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#ff6380"];
+  block_0x022C [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x022C</B></TD></TR><tr><td align="left">0x022C let retSize3 := returndatasize() // size=0</td></tr>
+<tr><td align="left">0x0230 returndatacopy(0x00, 0x00, retSize3) // 0x0</td></tr>
+<tr><td align="left">0x0231 let retSize4 := returndatasize() // size=0</td></tr>
+<tr><td align="left">0x0234 revert(0x00, retSize4) // empty</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#ff6380"];
+  block_0x0296 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0296</B></TD></TR><tr><td align="left">0x0299 revert(0x00, 0x00) // empty</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#ff6380"];
+  block_0x004C [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x004C</B></TD></TR><tr><td align="left">0x0052 let eq3 := eq(0x853828b6, function_selector)</td></tr>
+<tr><td align="left">0x0056 if eq3 { // jump_label_0x00d9</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0057 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0057</B></TD></TR><tr><td align="left">0x005D let eq4 := eq(0x8da5cb5b, function_selector)</td></tr>
+<tr><td align="left">0x0061 if eq4 { // jump_label_0x00f0</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x00D9 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x00D9</B></TD></TR><tr><td align="left">0x00D9 jump_label_0xd9:</td></tr>
+<tr><td align="left">0x00DA let callvalue_3 := callvalue()</td></tr>
+<tr><td align="left">0x00DC let zero_5 := iszero(callvalue_3)</td></tr>
+<tr><td align="left">0x00E0 if zero_5 { // jump_label_0x00e5</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x014F [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x014F</B></TD></TR><tr><td align="left">0x0152 revert(0x00, 0x00) // empty</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#ff6380"];
+  block_0x0239 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0239</B></TD></TR><tr><td align="left">0x0239 jump_label_0x239:</td></tr>
+<tr><td align="left">0x023C let slot_4 := sload(0x01)</td></tr>
+<tr><td align="left">0x023E jump(0x00c3) // jump_label_0X00C3:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x008D [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x008D</B></TD></TR><tr><td align="left">0x008D jump_label_0x8d:</td></tr>
+<tr><td align="left">0x0095 let dataLen2 := calldatasize()</td></tr>
+<tr><td align="left">0x0096 let calldata_args_length_1 := sub(dataLen2, 0x04)</td></tr>
+<tr><td align="left">0x0098 let add_3 := add(0x04, calldata_args_length_1)</td></tr>
+<tr><td align="left">0x009C let args_0 := calldataload(0x04)</td></tr>
+<tr><td align="left">0x00A0 let add_4 := add(0x20, 0x04) // add=0x24</td></tr>
+<tr><td align="left">0x00AB jump(0x0194) // jump_label_0X0194:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x023F [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x023F</B></TD></TR><tr><td align="left">0x023F jump_label_0x23f:</td></tr>
+<tr><td align="left">0x0244 let slot_5 := sload(0x00)</td></tr>
+<tr><td align="left">0x0249 let exp2 := exp(0x0100, 0x00) // exp = 0x1</td></tr>
+<tr><td align="left">0x024B let div3 := div(slot_144, exp2)</td></tr>
+<tr><td align="left">0x0261 let and_5 := and(0xffffffffffffffffffffffffffffffffffffffff, div3)</td></tr>
+<tr><td align="left">0x0277 let and_6 := and(0xffffffffffffffffffffffffffffffffffffffff, div3)</td></tr>
+<tr><td align="left">0x0278 let msgSender2 := caller()</td></tr>
+<tr><td align="left">0x028E let and_7 := and(0xffffffffffffffffffffffffffffffffffffffff, msgSender2)</td></tr>
+<tr><td align="left">0x028F let eq7 := eq(msgSender2, div3)</td></tr>
+<tr><td align="left">0x0290 let zero_6 := iszero(eq7)</td></tr>
+<tr><td align="left">0x0291 let zero_7 := iszero(zero_6)</td></tr>
+<tr><td align="left">0x0295 if eq7 { // jump_label_0x029a</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0338 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0338</B></TD></TR><tr><td align="left">0x033B revert(0x00, 0x00) // empty</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#ff6380"];
+  block_0x033C [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x033C</B></TD></TR><tr><td align="left">0x033C jump_label_0x33c:</td></tr>
+<tr><td align="left">0x0353 let and_20 := and(0xffffffffffffffffffffffffffffffffffffffff, args_0)</td></tr>
+<tr><td align="left">0x0357 let fmPtr_7 := mload(0x40) // fmPtr_1</td></tr>
+<tr><td align="left">0x035C let fmPtr_8 := mload(0x40) // fmPtr_1</td></tr>
+<tr><td align="left">0x035F let sub_6 := sub(fmPtr_1, fmPtr_1) // sub=0x0</td></tr>
+<tr><td align="left">0x0363 let gasAvailable1 := gas()</td></tr>
+<tr><td align="left">0x0364 let call_2_success := call(gasAvailable1, args_0, args_1, fmPtr_1, sub_6, fmPtr_1, 0x00)</td></tr>
+<tr><td align="left">0x036C jump(0x0192) // jump_label_0X0192:</td></tr>
+<tr><td align="left">0x036D</td><td align="left"><b>STOP</b></td><td align="left" color="grey"><i>// unreachable</i></td></tr></TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0041 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0041</B></TD></TR><tr><td align="left">0x0047 let eq2 := eq(0x4506e935, function_selector)</td></tr>
+<tr><td align="left">0x004B if eq2 { // jump_label_0x00ae</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x00AC [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x00AC</B></TD></TR><tr><td align="left">0x00AC jump_label_0xac:</td></tr>
+<tr><td align="left">0x00AD stop()</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#a8ff82"];
+  block_0x00FC [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x00FC</B></TD></TR><tr><td align="left">0x00FC jump_label_0xfc:</td></tr>
+<tr><td align="left">0x0104 jump(0x02bc) // jump_label_0X02BC:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0192 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0192</B></TD></TR><tr><td align="left">0x0192 jump_label_0x192:</td></tr>
+<tr><td align="left">0x0193 stop()</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#a8ff82"];
+  block_0x0194 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0194</B></TD></TR><tr><td align="left">0x0194 jump_label_0x194:</td></tr>
+<tr><td align="left">0x0199 let slot_8 := sload(0x00)</td></tr>
+<tr><td align="left">0x019E let exp5 := exp(0x0100, 0x00) // exp = 0x1</td></tr>
+<tr><td align="left">0x01A0 let div6 := div(slot_261, exp5)</td></tr>
+<tr><td align="left">0x01B6 let and_17 := and(0xffffffffffffffffffffffffffffffffffffffff, div6)</td></tr>
+<tr><td align="left">0x01CC let and_18 := and(0xffffffffffffffffffffffffffffffffffffffff, div6)</td></tr>
+<tr><td align="left">0x01CD let msgSender5 := caller()</td></tr>
+<tr><td align="left">0x01E3 let and_19 := and(0xffffffffffffffffffffffffffffffffffffffff, msgSender5)</td></tr>
+<tr><td align="left">0x01E4 let eq9 := eq(msgSender5, div6)</td></tr>
+<tr><td align="left">0x01E5 let zero_15 := iszero(eq9)</td></tr>
+<tr><td align="left">0x01E6 let zero_16 := iszero(zero_15)</td></tr>
+<tr><td align="left">0x01EA if eq9 { // jump_label_0x01ef</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0000 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0000</B></TD></TR><tr><td align="left">0x0004 mstore(0x40, fmPtr_1)</td></tr>
+<tr><td align="left">0x0007 let dataLen1 := calldatasize()</td></tr>
+<tr><td align="left">0x0008 let result1 := lt(dataLen1, 0x04)</td></tr>
+<tr><td align="left">0x000C if result1 { // jump_label_0x006d</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x00BA [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x00BA</B></TD></TR><tr><td align="left">0x00BA jump_label_0xba:</td></tr>
+<tr><td align="left">0x00C2 jump(0x0239) // jump_label_0X0239:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x00E5 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x00E5</B></TD></TR><tr><td align="left">0x00E5 jump_label_0xe5:</td></tr>
+<tr><td align="left">0x00ED jump(0x023f) // jump_label_0X023F:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x00EE [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x00EE</B></TD></TR><tr><td align="left">0x00EE jump_label_0xee:</td></tr>
+<tr><td align="left">0x00EF stop()</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#a8ff82"];
+  block_0x00F0 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x00F0</B></TD></TR><tr><td align="left">0x00F0 jump_label_0xf0:</td></tr>
+<tr><td align="left">0x00F1 let callvalue_4 := callvalue()</td></tr>
+<tr><td align="left">0x00F3 let zero_8 := iszero(callvalue_4)</td></tr>
+<tr><td align="left">0x00F7 if zero_8 { // jump_label_0x00fc</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0062 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0062</B></TD></TR><tr><td align="left">0x0068 let eq5 := eq(0xee4ae2c9, function_selector)</td></tr>
+<tr><td align="left">0x006C if eq5 { // jump_label_0x0147</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x006D [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x006D</B></TD></TR><tr><td align="left">0x006D jump_label_0x6d:</td></tr>
+<tr><td align="left">0x0073 let slot_2 := sload(0x01)</td></tr>
+<tr><td align="left">0x007A let add_2 := add(0x01, slot_70)</td></tr>
+<tr><td align="left">0x007E sstore(0x01, add_2)</td></tr>
+<tr><td align="left">0x0080 stop()</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#a8ff82"];
+  block_0x0081 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0081</B></TD></TR><tr><td align="left">0x0081 jump_label_0x81:</td></tr>
+<tr><td align="left">0x0082 let callvalue_1 := callvalue()</td></tr>
+<tr><td align="left">0x0084 let zero_1 := iszero(callvalue_1)</td></tr>
+<tr><td align="left">0x0088 if zero_1 { // jump_label_0x008d</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0105 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0105</B></TD></TR><tr><td align="left">0x0105 jump_label_0x105:</td></tr>
+<tr><td align="left">0x0108 let fmPtr_3 := mload(0x40) // fmPtr_1</td></tr>
+<tr><td align="left">0x0120 let and_9 := and(0xffffffffffffffffffffffffffffffffffffffff, div4)</td></tr>
+<tr><td align="left">0x0136 let and_10 := and(0xffffffffffffffffffffffffffffffffffffffff, div4)</td></tr>
+<tr><td align="left">0x0138 mstore(fmPtr_1, div4)</td></tr>
+<tr><td align="left">0x013B let add_6 := add(0x20, fmPtr_1) // add=0xa0</td></tr>
+<tr><td align="left">0x0141 let fmPtr_4 := mload(0x40) // fmPtr_1</td></tr>
+<tr><td align="left">0x0144 let sub_3 := sub(add_6, fmPtr_1) // sub=0x20</td></tr>
+<tr><td align="left">0x0146 return(fmPtr_1, sub_3) // return=div4</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#a8ff82"];
+  block_0x02BA [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x02BA</B></TD></TR><tr><td align="left">0x02BA jump_label_0x2ba:</td></tr>
+<tr><td align="left">0x02BB jump(0x00ee) // jump_label_0X00EE:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+
+          block_0x00FC -> block_0x02BC[label = "true", color = "green"];
+
+          block_0x0235 -> block_0x00AC[label = "internal_return", color = "green"];
+
+          block_0x0235 -> block_0x02BA[label = "true", color = "green"];
+
+          block_0x0041 -> block_0x00AE[label = "true", color = "green"];
+
+          block_0x0041 -> block_0x004C[label = "false", color = "red"];
+
+          block_0x00D9 -> block_0x00E5[label = "true", color = "green"];
+
+          block_0x00D9 -> block_0x00E1[label = "false", color = "red"];
+
+          block_0x023F -> block_0x0296[label = "false", color = "red"];
+
+          block_0x023F -> block_0x029A[label = "true", color = "green"];
+
+          block_0x02BC -> block_0x0105[label = "internal_return", color = "green"];
+
+          block_0x0153 -> block_0x02E1[label = "true", color = "green"];
+
+          block_0x033C -> block_0x0192[label = "internal_return", color = "green"];
+
+          block_0x02BA -> block_0x00EE[label = "internal_return", color = "green"];
+
+          block_0x00E5 -> block_0x023F[label = "true", color = "green"];
+
+          block_0x000D -> block_0x0081[label = "true", color = "green"];
+
+          block_0x000D -> block_0x0041[label = "false", color = "red"];
+
+          block_0x004C -> block_0x00D9[label = "true", color = "green"];
+
+          block_0x004C -> block_0x0057[label = "false", color = "red"];
+
+          block_0x0057 -> block_0x00F0[label = "true", color = "green"];
+
+          block_0x0057 -> block_0x0062[label = "false", color = "red"];
+
+          block_0x02E1 -> block_0x033C[label = "true", color = "green"];
+
+          block_0x02E1 -> block_0x0338[label = "false", color = "red"];
+
+          block_0x01EF -> block_0x0235[label = "true", color = "green"];
+
+          block_0x01EF -> block_0x022C[label = "false", color = "red"];
+
+          block_0x029A -> block_0x0194[label = "backward_jump", color = "green"];
+
+          block_0x0000 -> block_0x000D[label = "false", color = "red"];
+
+          block_0x0000 -> block_0x006D[label = "true", color = "green"];
+
+          block_0x00AE -> block_0x00BA[label = "true", color = "green"];
+
+          block_0x00AE -> block_0x00B6[label = "false", color = "red"];
+
+          block_0x00BA -> block_0x0239[label = "true", color = "green"];
+
+          block_0x00F0 -> block_0x00F8[label = "false", color = "red"];
+
+          block_0x00F0 -> block_0x00FC[label = "true", color = "green"];
+
+          block_0x0147 -> block_0x0153[label = "true", color = "green"];
+
+          block_0x0147 -> block_0x014F[label = "false", color = "red"];
+
+          block_0x0062 -> block_0x0147[label = "true", color = "green"];
+
+          block_0x0062 -> block_0x006D[label = "false", color = "red"];
+
+          block_0x0081 -> block_0x008D[label = "true", color = "green"];
+
+          block_0x0081 -> block_0x0089[label = "false", color = "red"];
+
+          block_0x008D -> block_0x0194[label = "true", color = "green"];
+
+          block_0x0194 -> block_0x01EF[label = "true", color = "green"];
+
+          block_0x0194 -> block_0x01EB[label = "false", color = "red"];
+
+          block_0x0239 -> block_0x00C3[label = "internal_return", color = "green"];
+
+}

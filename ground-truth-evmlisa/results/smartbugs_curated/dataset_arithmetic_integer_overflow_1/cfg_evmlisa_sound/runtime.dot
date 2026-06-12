@@ -1,0 +1,17 @@
+digraph CFG {
+	rankdir=TB;
+	0->55[ color="#B70000" ];
+	0->61[ color="#B70000" ];
+	61->66[ color="#B70000" ];
+	61->71[ color="#B70000" ];
+	71->117[ color="#000000" ];
+	117->134[ color="#000000" ];
+	0 [ fillcolor="#D3D3D3", label="Entry point 0\n- - - - - - - - - - - -\n0: PUSH1 0x60\l2: BLOCKHASH\l3: MSTORE\l4: PUSH1 0x00\l6: CALLDATALOAD\l7: PUSH29 0x0100000000000000000000000000000000000000000000000000000000\l37: SWAP1\l38: DIV\l39: PUSH4 0xffffffff\l44: AND\l45: DUP1\l46: PUSH4 0x1003e2d2\l51: EQ\l52: PUSH1 0x3d\l54: JUMPI\l", shape=box, style=filled ];
+	117 [ fillcolor="#D3D3D3", label="117: PUSH1 0x00\l119: DUP2\l120: PUSH1 0x00\l122: DUP1\l123: DUP3\l124: DUP3\l125: SLOAD\l126: ADD\l127: SWAP3\l128: POP\l129: POP\l130: DUP2\l131: SWAP1\l132: SSTORE\l133: POP\l", shape=box, style=filled ];
+	134 [ fillcolor="#D3D3D3", label="134: JUMPDEST\l135: SWAP2\l136: SWAP1\l137: POP\l138: JUMP\l", shape=box, style=filled ];
+	55 [ fillcolor="#EF8683", label="55: JUMPDEST\l56: PUSH1 0x00\l58: DUP1\l59: REVERT\l", shape=box, style=filled ];
+	61 [ fillcolor="#D3D3D3", label="61: CALLVALUE\l62: ISZERO\l63: PUSH1 0x47\l65: JUMPI\l", shape=box, style=filled ];
+	66 [ fillcolor="#EF8683", label="66: PUSH1 0x00\l68: DUP1\l69: REVERT\l", shape=box, style=filled ];
+	71 [ fillcolor="#D3D3D3", label="71: PUSH1 0x5b\l73: PUSH1 0x04\l75: DUP1\l76: DUP1\l77: CALLDATALOAD\l78: SWAP1\l79: PUSH1 0x20\l81: ADD\l82: SWAP1\l83: SWAP2\l84: SWAP1\l85: POP\l86: POP\l87: PUSH1 0x75\l89: JUMP\l", shape=box, style=filled ];
+
+}

@@ -1,0 +1,46 @@
+{
+  "tool1_name": "evmlisa",
+  "tool2_name": "evmflow",
+  "constructor": {
+    "tool1_edges": 14,
+    "tool2_edges": 19,
+    "tool1_blocks": 13,
+    "tool2_blocks": 22,
+    "tool1_dead_blocks": 3,
+    "matched_edges": 14,
+    "spurious_edges": 5,
+    "missing_edges": 0,
+    "precision": 0.7368421052631579,
+    "recall": 1,
+    "f1_score": 0.8484848484848484,
+    "jaccard": 0.7368421052631579
+  },
+  "runtime": {
+    "tool1_edges": 172,
+    "tool2_edges": 246,
+    "tool1_blocks": 164,
+    "tool2_blocks": 221,
+    "tool1_dead_blocks": 19,
+    "matched_edges": 172,
+    "spurious_edges": 74,
+    "missing_edges": 0,
+    "precision": 0.6991869918699187,
+    "recall": 1,
+    "f1_score": 0.8229665071770336,
+    "jaccard": 0.6991869918699187
+  },
+  "aggregated": {
+    "tool1_edges": 186,
+    "tool2_edges": 265,
+    "tool1_blocks": 177,
+    "tool2_blocks": 243,
+    "tool1_dead_blocks": 22,
+    "matched_edges": 186,
+    "spurious_edges": 79,
+    "missing_edges": 0,
+    "precision": 0.7018867924528301,
+    "recall": 1,
+    "f1_score": 0.8248337028824834,
+    "jaccard": 0.7018867924528301
+  }
+}

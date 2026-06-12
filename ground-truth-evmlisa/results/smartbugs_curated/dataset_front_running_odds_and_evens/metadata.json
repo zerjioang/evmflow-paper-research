@@ -1,0 +1,19 @@
+{
+  "chain": "demo",
+  "address": "dataset_front_running_odds_and_evens",
+  "contract_name": "odds_and_evens",
+  "compiler_version": "0.4.2",
+  "optimization_used": false,
+  "runs": 0,
+  "evm_version": "london",
+  "license_type": "Unknown",
+  "constructor_arguments": "",
+  "proxy": false,
+  "implementation": "",
+  "creation_tx_hash": "",
+  "bytecode_hash": "",
+  "source_files": [
+    "odds_and_evens.sol"
+  ],
+  "downloaded_at": "2026-06-08T17:42:16Z"
+}

@@ -1,0 +1,34 @@
+digraph CFG {
+	rankdir=TB;
+	0->16[ color="#B70000" ];
+	0->11[ color="#B70000" ];
+	16->65[ color="#B70000" ];
+	16->44[ color="#B70000" ];
+	44->64[ color="#000000" ];
+	64->158[ color="#000000" ];
+	65->158[ color="#000000" ];
+	158->183[ color="#B70000" ];
+	183->189[ color="#000000" ];
+	189->198[ color="#B70000" ];
+	189->217[ color="#5F9747" ];
+	217->235[ color="#000000" ];
+	235->240[ color="#000000" ];
+	240->249[ color="#B70000" ];
+	240->265[ color="#B70000" ];
+	0 [ fillcolor="#D3D3D3", label="Entry point 0\n- - - - - - - - - - - -\n0: DUP1\l1: PUSH1 0x40\l3: MSTORE\l4: CALLVALUE\l5: DUP1\l6: ISZERO\l7: PUSH2 0x0010\l10: JUMPI\l", shape=box, style=filled ];
+	11 [ fillcolor="#EF8683", label="11: PUSH1 0x00\l13: DUP1\l14: REVERT\l", shape=box, style=filled ];
+	158 [ fillcolor="#D3D3D3", label="158: DUP3\l159: DUP1\l160: SLOAD\l161: DUP3\l162: DUP3\l163: SSTORE\l164: SWAP1\l165: PUSH1 0x00\l167: MSTORE\l168: PUSH1 0x20\l170: PUSH1 0x00\l172: SHA3\l173: SWAP1\l174: DUP2\l175: ADD\l176: SWAP3\l177: DUP3\l178: ISZERO\l179: PUSH2 0x00da\l182: JUMPI\l", shape=box, style=filled ];
+	16 [ fillcolor="#D3D3D3", label="16: POP\l17: PUSH1 0x00\l19: PUSH1 0x40\l21: MLOAD\l22: SWAP1\l23: DUP1\l24: DUP3\l25: MSTORE\l26: DUP1\l27: PUSH1 0x20\l29: MUL\l30: PUSH1 0x20\l32: ADD\l33: DUP3\l34: ADD\l35: PUSH1 0x40\l37: MSTORE\l38: DUP1\l39: ISZERO\l40: PUSH2 0x0041\l43: JUMPI\l", shape=box, style=filled ];
+	183 [ fillcolor="#D3D3D3", label="183: SWAP2\l184: PUSH1 0x20\l186: MUL\l187: DUP3\l188: ADD\l", shape=box, style=filled ];
+	189 [ fillcolor="#D3D3D3", label="189: JUMPDEST\l190: DUP3\l191: DUP2\l192: GT\l193: ISZERO\l194: PUSH2 0x00d9\l197: JUMPI\l", shape=box, style=filled ];
+	198 [ fillcolor="#D3D3D3", label="198: DUP3\l199: MLOAD\l200: DUP3\l201: SSTORE\l202: SWAP2\l203: PUSH1 0x20\l205: ADD\l206: SWAP2\l207: SWAP1\l208: PUSH1 0x01\l210: ADD\l211: SWAP1\l212: PUSH2 0x00be\l215: JUMP\l", shape=box, style=filled ];
+	217 [ fillcolor="#D3D3D3", label="217: JUMPDEST\l218: POP\l219: SWAP1\l220: POP\l221: PUSH2 0x00e7\l224: SWAP2\l225: SWAP1\l226: PUSH2 0x00eb\l229: JUMP\l", shape=box, style=filled ];
+	235 [ fillcolor="#D3D3D3", label="235: PUSH2 0x010d\l238: SWAP2\l239: SWAP1\l", shape=box, style=filled ];
+	240 [ fillcolor="#D3D3D3", label="240: JUMPDEST\l241: DUP1\l242: DUP3\l243: GT\l244: ISZERO\l245: PUSH2 0x0109\l248: JUMPI\l", shape=box, style=filled ];
+	249 [ fillcolor="#D3D3D3", label="249: PUSH1 0x00\l251: DUP2\l252: PUSH1 0x00\l254: SWAP1\l255: SSTORE\l256: POP\l257: PUSH1 0x01\l259: ADD\l260: PUSH2 0x00f1\l263: JUMP\l", shape=box, style=filled ];
+	265 [ fillcolor="#D3D3D3", label="265: POP\l266: SWAP1\l267: JUMP\l", shape=box, style=filled ];
+	44 [ fillcolor="#D3D3D3", label="44: DUP2\l45: PUSH1 0x20\l47: ADD\l48: PUSH1 0x20\l50: DUP3\l51: MUL\l52: DUP1\l53: CODESIZE\l54: DUP4\l55: CODECOPY\l56: DUP1\l57: DUP3\l58: ADD\l59: SWAP2\l60: POP\l61: POP\l62: SWAP1\l63: POP\l", shape=box, style=filled ];
+	64 [ fillcolor="#D3D3D3", label="64: JUMPDEST\l65: POP\l66: PUSH1 0x00\l68: SWAP1\l69: DUP1\l70: MLOAD\l71: SWAP1\l72: PUSH1 0x20\l74: ADD\l75: SWAP1\l76: PUSH2 0x0057\l79: SWAP3\l80: SWAP2\l81: SWAP1\l82: PUSH2 0x009e\l85: JUMP\l", shape=box, style=filled ];
+	65 [ fillcolor="#D3D3D3", label="65: POP\l66: PUSH1 0x00\l68: SWAP1\l69: DUP1\l70: MLOAD\l71: SWAP1\l72: PUSH1 0x20\l74: ADD\l75: SWAP1\l76: PUSH2 0x0057\l79: SWAP3\l80: SWAP2\l81: SWAP1\l82: PUSH2 0x009e\l85: JUMP\l", shape=box, style=filled ];
+
+}

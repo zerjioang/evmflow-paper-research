@@ -1,0 +1,56 @@
+digraph CFG {
+	labelloc = "t";
+	fontsize = 16;
+
+	graph [fontname="JetBrains Mono"];
+	node [shape=record, style="filled", fontname="JetBrains Mono"];
+	edge [fontname="JetBrains Mono"];
+
+	start [
+		label="START",
+		fontname="Courier New,Product Sans",
+		shape="invhouse",
+		style="filled",
+		color="#519dfc",
+		fillcolor="#c2ddff"
+	];
+
+	start -> block_0x0000 [label="entrypoint"];
+  block_0x0000 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0000</B></TD></TR><tr><td align="left">0x000B codecopy(0x0b, 0x0030, 0x1427) // copy=constructor code</td></tr>
+<tr><td align="left">0x000D let memPos_1 := mload(0x0b) // memPos_1</td></tr>
+<tr><td align="left">0x0010 let byte1 := byte(0x00, memPos_1)</td></tr>
+<tr><td align="left">0x0013 let eq1 := eq(0x73, byte1)</td></tr>
+<tr><td align="left">0x0017 let eq2 := eq(eq1, 0x00)</td></tr>
+<tr><td align="left">0x001B if eq2 { // jump_label_0x0020</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x001C [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x001C</B></TD></TR><tr><td align="left">0x001F jump(0x0022) // jump_label_0X0022:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0022 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0022</B></TD></TR><tr><td align="left">0x0022 jump_label_0x22:</td></tr>
+<tr><td align="left">0x0024 let contractAddr1 := address()</td></tr>
+<tr><td align="left">0x0027 mstore(0x00, contractAddr1)</td></tr>
+<tr><td align="left">0x002B mstore8(0x0b, 0x73)</td></tr>
+<tr><td align="left">0x002E return(0x0b, 0x1427) // return=0x73</td></tr>
+<tr><td align="left">0x002F</td><td align="left"><b>STOP</b></td><td align="left" color="grey"><i>// unreachable</i></td></tr></TABLE>
+    >, shape=box, color="green", fillcolor="#a8ff82"];
+  block_0x0020 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0020</B></TD></TR><tr><td align="left">0x0020 jump_label_0x20:</td></tr>
+<tr><td align="left">0x0021 assert() // INVALID</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#ff6380"];
+
+          block_0x0000 -> block_0x0020[label = "true", color = "green"];
+
+          block_0x0000 -> block_0x001C[label = "false", color = "red"];
+
+          block_0x001C -> block_0x0022[label = "true", color = "green"];
+
+}

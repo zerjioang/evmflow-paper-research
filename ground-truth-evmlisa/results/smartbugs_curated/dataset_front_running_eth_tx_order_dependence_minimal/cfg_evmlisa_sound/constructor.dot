@@ -1,0 +1,13 @@
+digraph CFG {
+	rankdir=TB;
+	0->10[ color="#B70000" ];
+	0->15[ color="#5F9747" ];
+	15->80[ color="#000000" ];
+	80->81[ color="#000000" ];
+	0 [ fillcolor="#D3D3D3", label="Entry point 0\n- - - - - - - - - - - -\n0: PUSH1 0x60\l2: BLOCKHASH\l3: MSTORE\l4: CALLVALUE\l5: ISZERO\l6: PUSH2 0x000f\l9: JUMPI\l", shape=box, style=filled ];
+	10 [ fillcolor="#EF8683", label="10: PUSH1 0x00\l12: DUP1\l13: REVERT\l", shape=box, style=filled ];
+	15 [ fillcolor="#D3D3D3", label="15: JUMPDEST\l16: CALLER\l17: PUSH1 0x00\l19: DUP1\l20: PUSH2 0x0100\l23: EXP\l24: DUP2\l25: SLOAD\l26: DUP2\l27: PUSH20 0xffffffffffffffffffffffffffffffffffffffff\l48: MUL\l49: NOT\l50: AND\l51: SWAP1\l52: DUP4\l53: PUSH20 0xffffffffffffffffffffffffffffffffffffffff\l74: AND\l75: MUL\l76: OR\l77: SWAP1\l78: SSTORE\l79: POP\l", shape=box, style=filled ];
+	80 [ fillcolor="#D3D3D3", label="80: JUMPDEST\l", shape=box, style=filled ];
+	81 [ fillcolor="#A6EC99", label="81: JUMPDEST\l82: PUSH2 0x031c\l85: DUP1\l86: PUSH2 0x0061\l89: PUSH1 0x00\l91: CODECOPY\l92: PUSH1 0x00\l94: RETURN\l", shape=box, style=filled ];
+
+}

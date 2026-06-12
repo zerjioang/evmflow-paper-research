@@ -1,0 +1,5 @@
+digraph CFG {
+	rankdir=TB;
+	0 [ fillcolor="#EF8683", label="Entry point 0\n- - - - - - - - - - - -\n0: DUP1\l1: PUSH1 0x40\l3: MSTORE\l4: PUSH1 0x00\l6: DUP1\l7: REVERT\l", shape=box, style=filled ];
+
+}

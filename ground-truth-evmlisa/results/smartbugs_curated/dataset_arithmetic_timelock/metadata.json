@@ -1,0 +1,19 @@
+{
+  "chain": "demo",
+  "address": "dataset_arithmetic_timelock",
+  "contract_name": "timelock",
+  "compiler_version": "0.4.10",
+  "optimization_used": false,
+  "runs": 0,
+  "evm_version": "london",
+  "license_type": "Unknown",
+  "constructor_arguments": "",
+  "proxy": false,
+  "implementation": "",
+  "creation_tx_hash": "",
+  "bytecode_hash": "",
+  "source_files": [
+    "timelock.sol"
+  ],
+  "downloaded_at": "2026-06-08T17:42:16Z"
+}

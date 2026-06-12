@@ -1,0 +1,76 @@
+digraph CFG {
+	labelloc = "t";
+	fontsize = 16;
+
+	graph [fontname="JetBrains Mono"];
+	node [shape=record, style="filled", fontname="JetBrains Mono"];
+	edge [fontname="JetBrains Mono"];
+
+	start [
+		label="START",
+		fontname="Courier New,Product Sans",
+		shape="invhouse",
+		style="filled",
+		color="#519dfc",
+		fillcolor="#c2ddff"
+	];
+
+	start -> block_0x0000 [label="entrypoint"];
+  block_0x0010 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0010</B></TD></TR><tr><td align="left">0x0010 jump_label_0x10:</td></tr>
+<tr><td align="left">0x002E let slot_1 := sload(0x00)</td></tr>
+<tr><td align="left">0x002F let add_1 := add(slot_15, 0x01)</td></tr>
+<tr><td align="left">0x0032 sstore(0x00, add_1)</td></tr>
+<tr><td align="left">0x003B let sub_1 := sub(add_1, 0x01)</td></tr>
+<tr><td align="left">0x003F mstore(0x00, 0x00)</td></tr>
+<tr><td align="left">0x0044 let khash_1 := keccak256(0x00, 0x20) // keccak256=0x00</td></tr>
+<tr><td align="left">0x0045 let add_2 := add(0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563, sub_1)</td></tr>
+<tr><td align="left">0x0052 let exp1 := exp(0x0100, 0x00) // exp = 0x1</td></tr>
+<tr><td align="left">0x0054 let slot_2 := sload(add_2)</td></tr>
+<tr><td align="left">0x006B let mul_1 := mul(mul_1, exp1) // mul = 0xffffffffffffffffffffffffffffffffffffffff</td></tr>
+<tr><td align="left">0x006C let not_1 := not(mul_1)</td></tr>
+<tr><td align="left">0x006D let and_1 := and(not_1, and_1)</td></tr>
+<tr><td align="left">0x0085 let and_2 := and(0xffffffffffffffffffffffffffffffffffffffff, and_2)</td></tr>
+<tr><td align="left">0x0086 let mul_2 := mul(and_2, exp1) // mul = 0x79b483371e87d664cd39491b5f06250165e4b184</td></tr>
+<tr><td align="left">0x0087 let or_1 := or(and_2, and_1)</td></tr>
+<tr><td align="left">0x0089 sstore(add_2, or_1)</td></tr>
+<tr><td align="left">0x00A8 let slot_3 := sload(0x00)</td></tr>
+<tr><td align="left">0x00A9 let add_3 := add(memory.read, 0x01)</td></tr>
+<tr><td align="left">0x00AC sstore(0x00, add_3)</td></tr>
+<tr><td align="left">0x00B5 let sub_2 := sub(add_3, 0x01)</td></tr>
+<tr><td align="left">0x00B9 mstore(0x00, 0x00)</td></tr>
+<tr><td align="left">0x00BE let khash_2 := keccak256(0x00, 0x20) // keccak256=0x00</td></tr>
+<tr><td align="left">0x00BF let add_4 := add(0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563, sub_2)</td></tr>
+<tr><td align="left">0x00CC let exp2 := exp(0x0100, 0x00) // exp = 0x1</td></tr>
+<tr><td align="left">0x00CE let slot_4 := sload(add_4)</td></tr>
+<tr><td align="left">0x00E5 let mul_3 := mul(mul_3, exp2) // mul = 0xffffffffffffffffffffffffffffffffffffffff</td></tr>
+<tr><td align="left">0x00E6 let not_2 := not(mul_3)</td></tr>
+<tr><td align="left">0x00E7 let and_3 := and(not_2, and_3)</td></tr>
+<tr><td align="left">0x00FF let and_4 := and(0xffffffffffffffffffffffffffffffffffffffff, and_4)</td></tr>
+<tr><td align="left">0x0100 let mul_4 := mul(and_4, exp2) // mul = 0x79b483371e87d664cd39491b5f06250165e4b185</td></tr>
+<tr><td align="left">0x0101 let or_2 := or(and_4, and_3)</td></tr>
+<tr><td align="left">0x0103 sstore(add_4, or_2)</td></tr>
+<tr><td align="left">0x010F codecopy(0x00, 0x0114, 0x0213) // copy=constructor code</td></tr>
+<tr><td align="left">0x0112 return(0x00, 0x0213) // return=0x60806040...</td></tr>
+<tr><td align="left">0x0113</td><td align="left"><b>STOP</b></td><td align="left" color="grey"><i>// unreachable</i></td></tr></TABLE>
+    >, shape=box, color="green", fillcolor="#a8ff82"];
+  block_0x0000 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0000</B></TD></TR><tr><td align="left">0x0004 mstore(0x40, 0x80)</td></tr>
+<tr><td align="left">0x0005 let callvalue_1 := callvalue()</td></tr>
+<tr><td align="left">0x0007 let zero_1 := iszero(callvalue_1)</td></tr>
+<tr><td align="left">0x000B if zero_1 { // jump_label_0x0010</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x000C [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x000C</B></TD></TR><tr><td align="left">0x000F revert(0x00, 0x00) // empty</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#ff6380"];
+
+          block_0x0000 -> block_0x0010[label = "true", color = "green"];
+
+          block_0x0000 -> block_0x000C[label = "false", color = "red"];
+
+}

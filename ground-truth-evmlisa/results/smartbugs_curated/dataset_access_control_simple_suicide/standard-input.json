@@ -1,0 +1,19 @@
+{
+  "language": "Solidity",
+  "settings": {
+    "outputSelection": {
+      "*": {
+        "*": [
+          "abi",
+          "evm.bytecode",
+          "evm.deployedBytecode"
+        ]
+      }
+    }
+  },
+  "sources": {
+    "simple_suicide.sol": {
+      "content": "/*\n * @source: https://github.com/SmartContractSecurity/SWC-registry/blob/master/test_cases/unprotected_critical_functions/simple_suicide.sol\n * @author: -\n * @vulnerable_at_lines: 12,13\n */\n\n//added prgma version\npragma solidity ^0.4.0;\n\ncontract SimpleSuicide {\n  // \u003cyes\u003e \u003creport\u003e ACCESS_CONTROL\n  function sudicideAnyone() {\n    selfdestruct(msg.sender);\n  }\n\n}\n"
+    }
+  }
+}

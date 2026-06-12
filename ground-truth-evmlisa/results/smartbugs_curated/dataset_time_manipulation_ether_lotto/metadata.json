@@ -1,0 +1,19 @@
+{
+  "chain": "demo",
+  "address": "dataset_time_manipulation_ether_lotto",
+  "contract_name": "ether_lotto",
+  "compiler_version": "0.4.15",
+  "optimization_used": false,
+  "runs": 0,
+  "evm_version": "london",
+  "license_type": "Unknown",
+  "constructor_arguments": "",
+  "proxy": false,
+  "implementation": "",
+  "creation_tx_hash": "",
+  "bytecode_hash": "",
+  "source_files": [
+    "ether_lotto.sol"
+  ],
+  "downloaded_at": "2026-06-08T17:42:16Z"
+}

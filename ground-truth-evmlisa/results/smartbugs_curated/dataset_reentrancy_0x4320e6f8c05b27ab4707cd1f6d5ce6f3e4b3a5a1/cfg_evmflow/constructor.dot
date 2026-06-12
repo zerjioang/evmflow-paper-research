@@ -1,0 +1,54 @@
+digraph CFG {
+	labelloc = "t";
+	fontsize = 16;
+
+	graph [fontname="JetBrains Mono"];
+	node [shape=record, style="filled", fontname="JetBrains Mono"];
+	edge [fontname="JetBrains Mono"];
+
+	start [
+		label="START",
+		fontname="Courier New,Product Sans",
+		shape="invhouse",
+		style="filled",
+		color="#519dfc",
+		fillcolor="#c2ddff"
+	];
+
+	start -> block_0x0000 [label="entrypoint"];
+  block_0x006C [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x006C</B></TD></TR><tr><td align="left">0x006F revert(0x00, 0x00) // empty</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#ff6380"];
+  block_0x0070 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0070</B></TD></TR><tr><td align="left">0x0070 jump_label_0x70:</td></tr>
+<tr><td align="left">0x007A codecopy(0x00, 0x007f, 0x0608) // copy=constructor code</td></tr>
+<tr><td align="left">0x007D return(0x00, 0x0608) // return=0x60606040...</td></tr>
+<tr><td align="left">0x007E</td><td align="left"><b>STOP</b></td><td align="left" color="grey"><i>// unreachable</i></td></tr></TABLE>
+    >, shape=box, color="green", fillcolor="#a8ff82"];
+  block_0x0000 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0000</B></TD></TR><tr><td align="left">0x0004 mstore(0x40, 0x60)</td></tr>
+<tr><td align="left">0x0010 sstore(0x01, 0x0de0b6b3a7640000)</td></tr>
+<tr><td align="left">0x002D let exp1 := exp(0x0100, 0x00) // exp = 0x1</td></tr>
+<tr><td align="left">0x002F let slot_1 := sload(0x02)</td></tr>
+<tr><td align="left">0x0046 let mul_1 := mul(mul_1, exp1) // mul = 0xffffffffffffffffffffffffffffffffffffffff</td></tr>
+<tr><td align="left">0x0047 let not_1 := not(mul_1)</td></tr>
+<tr><td align="left">0x0048 let and_1 := and(not_1, and_1)</td></tr>
+<tr><td align="left">0x0060 let and_2 := and(0xffffffffffffffffffffffffffffffffffffffff, and_2)</td></tr>
+<tr><td align="left">0x0061 let mul_2 := mul(and_2, exp1) // mul = 0x0486cf65a2f2f3a392cbea398afb7f5f0b72ff46</td></tr>
+<tr><td align="left">0x0062 let or_1 := or(and_2, and_1)</td></tr>
+<tr><td align="left">0x0064 sstore(0x02, or_1)</td></tr>
+<tr><td align="left">0x0066 let callvalue_1 := callvalue()</td></tr>
+<tr><td align="left">0x0067 let zero_1 := iszero(callvalue_1)</td></tr>
+<tr><td align="left">0x006B if zero_1 { // jump_label_0x0070</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+
+          block_0x0000 -> block_0x0070[label = "true", color = "green"];
+
+          block_0x0000 -> block_0x006C[label = "false", color = "red"];
+
+}

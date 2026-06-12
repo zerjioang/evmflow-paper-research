@@ -1,0 +1,75 @@
+{
+  "tool_version": "1.0.0",
+  "timestamp": "2026-06-08T17:44:46Z",
+  "chain": "demo",
+  "contract": {
+    "address": "dataset_access_control_unprotected0",
+    "name": "",
+    "source_file": ""
+  },
+  "compilation": {
+    "input": {
+      "compiler_version": "",
+      "compiler_source": "",
+      "optimization_used": false,
+      "optimization_runs": 0,
+      "evm_version": "",
+      "source_files": null
+    },
+    "output": {
+      "creation_bytecode_length": 0,
+      "runtime_bytecode_length": 0,
+      "artifact_size_bytes": 0,
+      "compilation_duration_ms": 0,
+      "success": false
+    }
+  },
+  "evmlisa": {
+    "config": {
+      "flags": [
+        "--show-all-instructions-in-cfg",
+        "--paper-stats"
+      ]
+    },
+    "constructor_cfg": {
+      "functions": 1,
+      "blocks": 5,
+      "edges": 4,
+      "total_instructions": 0,
+      "max_block_instructions": 0,
+      "min_block_instructions": 0,
+      "avg_block_instructions": 0
+    },
+    "runtime_cfg": {
+      "functions": 1,
+      "blocks": 7,
+      "edges": 6,
+      "total_instructions": 0,
+      "max_block_instructions": 0,
+      "min_block_instructions": 0,
+      "avg_block_instructions": 0
+    },
+    "execution_time_ms": 10000,
+    "docker_image": "local/evm-lisa:latest"
+  },
+  "execution": {
+    "start_time": "2026-06-08T17:44:46Z",
+    "end_time": "2026-06-08T17:44:46Z",
+    "total_duration_ms": 9223372036854,
+    "phases": {
+      "compare": {
+        "status": "success",
+        "duration_ms": 0,
+        "start_time": "2026-06-08T21:25:39Z",
+        "end_time": "2026-06-08T21:25:39Z"
+      },
+      "evmflow": {
+        "status": "success",
+        "duration_ms": 498,
+        "start_time": "2026-06-08T21:24:56Z",
+        "end_time": "2026-06-08T21:24:57Z"
+      }
+    },
+    "success": true
+  }
+}

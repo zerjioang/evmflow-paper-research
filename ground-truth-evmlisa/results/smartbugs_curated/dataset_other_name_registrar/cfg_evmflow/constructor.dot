@@ -1,0 +1,63 @@
+digraph CFG {
+	labelloc = "t";
+	fontsize = 16;
+
+	graph [fontname="JetBrains Mono"];
+	node [shape=record, style="filled", fontname="JetBrains Mono"];
+	edge [fontname="JetBrains Mono"];
+
+	start [
+		label="START",
+		fontname="Courier New,Product Sans",
+		shape="invhouse",
+		style="filled",
+		color="#519dfc",
+		fillcolor="#c2ddff"
+	];
+
+	start -> block_0x0000 [label="entrypoint"];
+  block_0x0025 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0025</B></TD></TR><tr><td align="left">0x0028 revert(0x00, 0x00) // empty</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor="#ff6380"];
+  block_0x0029 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0029</B></TD></TR><tr><td align="left">0x0029 jump_label_0x29:</td></tr>
+<tr><td align="left">0x002A jump_label_0x2a:</td></tr>
+<tr><td align="left">0x0034 codecopy(0x00, 0x0039, 0x03fc) // copy=constructor code</td></tr>
+<tr><td align="left">0x0037 return(0x00, 0x03fc) // return=0x60606040...</td></tr>
+<tr><td align="left">0x0038</td><td align="left"><b>STOP</b></td><td align="left" color="grey"><i>// unreachable</i></td></tr></TABLE>
+    >, shape=box, color="green", fillcolor="#a8ff82"];
+  block_0x0029 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0029</B></TD></TR><tr><td align="left">0x0029 jump_label_0x29:</td></tr>
+<tr><td align="left">0x002A jump_label_0x2a:</td></tr>
+<tr><td align="left">0x0034 codecopy(0x00, 0x0039, 0x03fc) // copy=constructor code</td></tr>
+<tr><td align="left">0x0037 return(0x00, 0x03fc) // return=0x60606040...</td></tr>
+<tr><td align="left">0x0038</td><td align="left"><b>STOP</b></td><td align="left" color="grey"><i>// unreachable</i></td></tr></TABLE>
+    >, shape=box, color="green", fillcolor="#a8ff82"];
+  block_0x0000 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0000</B></TD></TR><tr><td align="left">0x0004 mstore(0x40, 0x60)</td></tr>
+<tr><td align="left">0x000D let exp1 := exp(0x0100, 0x00) // exp = 0x1</td></tr>
+<tr><td align="left">0x000F let slot_1 := sload(0x00)</td></tr>
+<tr><td align="left">0x0013 let mul_1 := mul(mul_1, exp1) // mul = 0xff</td></tr>
+<tr><td align="left">0x0014 let not_1 := not(mul_1)</td></tr>
+<tr><td align="left">0x0015 let and_1 := and(not_1, and_1)</td></tr>
+<tr><td align="left">0x0018 let zero_1 := iszero(0x00)</td></tr>
+<tr><td align="left">0x0019 let zero_2 := iszero(zero_1)</td></tr>
+<tr><td align="left">0x001A let mul_2 := mul(zero_2, exp1) // mul = 0x0</td></tr>
+<tr><td align="left">0x001B let or_1 := or(zero_2, and_1)</td></tr>
+<tr><td align="left">0x001D sstore(0x00, and_1)</td></tr>
+<tr><td align="left">0x001F let callvalue_1 := callvalue()</td></tr>
+<tr><td align="left">0x0020 let zero_3 := iszero(callvalue_1)</td></tr>
+<tr><td align="left">0x0024 if zero_3 { // jump_label_0x0029</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+
+          block_0x0000 -> block_0x0025[label = "false", color = "red"];
+
+          block_0x0000 -> block_0x0029[label = "true", color = "green"];
+
+}

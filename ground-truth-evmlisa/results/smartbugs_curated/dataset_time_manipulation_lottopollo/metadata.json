@@ -1,0 +1,19 @@
+{
+  "chain": "demo",
+  "address": "dataset_time_manipulation_lottopollo",
+  "contract_name": "lottopollo",
+  "compiler_version": "0.4.0",
+  "optimization_used": false,
+  "runs": 0,
+  "evm_version": "london",
+  "license_type": "Unknown",
+  "constructor_arguments": "",
+  "proxy": false,
+  "implementation": "",
+  "creation_tx_hash": "",
+  "bytecode_hash": "",
+  "source_files": [
+    "lottopollo.sol"
+  ],
+  "downloaded_at": "2026-06-08T17:42:16Z"
+}

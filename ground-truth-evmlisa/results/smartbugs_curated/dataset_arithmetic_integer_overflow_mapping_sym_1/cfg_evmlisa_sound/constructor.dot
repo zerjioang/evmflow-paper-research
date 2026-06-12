@@ -1,0 +1,9 @@
+digraph CFG {
+	rankdir=TB;
+	0->10[ color="#B70000" ];
+	0->12[ color="#5F9747" ];
+	0 [ fillcolor="#D3D3D3", label="Entry point 0\n- - - - - - - - - - - -\n0: PUSH1 0x60\l2: BLOCKHASH\l3: MSTORE\l4: CALLVALUE\l5: ISZERO\l6: PUSH2 0x000c\l9: JUMPI\l", shape=box, style=filled ];
+	10 [ fillcolor="#EF8683", label="10: INVALID\l", shape=box, style=filled ];
+	12 [ fillcolor="#A6EC99", label="12: JUMPDEST\l13: PUSH1 0xb2\l15: DUP1\l16: PUSH2 0x001b\l19: PUSH1 0x00\l21: CODECOPY\l22: PUSH1 0x00\l24: RETURN\l", shape=box, style=filled ];
+
+}

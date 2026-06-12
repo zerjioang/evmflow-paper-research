@@ -1,0 +1,246 @@
+digraph CFG {
+	labelloc = "t";
+	fontsize = 16;
+
+	graph [fontname="JetBrains Mono"];
+	node [shape=record, style="filled", fontname="JetBrains Mono"];
+	edge [fontname="JetBrains Mono"];
+
+	start [
+		label="START",
+		fontname="Courier New,Product Sans",
+		shape="invhouse",
+		style="filled",
+		color="#519dfc",
+		fillcolor="#c2ddff"
+	];
+
+	start -> block_0x0000 [label="entrypoint"];
+  block_0x0245 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0245</B></TD></TR><tr><td align="left">0x0246 let fmPtr_131 := mload(add_390) // fmPtr_131</td></tr>
+<tr><td align="left">0x0248 sstore(add_391, fmPtr_131)</td></tr>
+<tr><td align="left">0x024C let add_392 := add(0x20, add_390) // add=0x1080</td></tr>
+<tr><td align="left">0x0251 let add_393 := add(0x01, add_391) // add=0x8a35acfbc15ff81a39ae7d344fd709f28e8600b4aa8c65c6b64bfe7fe36bd21b</td></tr>
+<tr><td align="left">0x0257 jump(0x00023b) // jump_label_0X00023B:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0131 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0131</B></TD></TR><tr><td align="left">0x0131</td><td align="left"><b>JUMPDEST</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0132</td><td align="left"><b>JUMPDEST</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0133</td><td align="left"><b>JUMPDEST</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0134</td><td align="left"><b>CALLER</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0135</td><td align="left"><b>PUSH1</b> 0x03</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0137</td><td align="left"><b>PUSH1</b> 0x00</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0139</td><td align="left"><b>PUSH2</b> 0x0100</td><td align="left" color="grey"></td></tr><tr><td align="left">0x013C</td><td align="left"><b>EXP</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x013D</td><td align="left"><b>DUP2</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x013E</td><td align="left"><b>SLOAD</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x013F</td><td align="left"><b>DUP2</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0140</td><td align="left"><b>PUSH20</b> 0xffffffffffffffffffffffffffffffffffffffff</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0155</td><td align="left"><b>MUL</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0156</td><td align="left"><b>NOT</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0157</td><td align="left"><b>AND</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0158</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0159</td><td align="left"><b>DUP4</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x015A</td><td align="left"><b>PUSH20</b> 0xffffffffffffffffffffffffffffffffffffffff</td><td align="left" color="grey"></td></tr><tr><td align="left">0x016F</td><td align="left"><b>AND</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0170</td><td align="left"><b>MUL</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0171</td><td align="left"><b>OR</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0172</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0173</td><td align="left"><b>SSTORE</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0174</td><td align="left"><b>POP</b></td><td align="left" color="grey"></td></tr></TABLE>
+    >, shape=box, color="red", fillcolor=white];
+  block_0x0131 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0131</B></TD></TR><tr><td align="left">0x0131</td><td align="left"><b>JUMPDEST</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0132</td><td align="left"><b>JUMPDEST</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0133</td><td align="left"><b>JUMPDEST</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0134</td><td align="left"><b>CALLER</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0135</td><td align="left"><b>PUSH1</b> 0x03</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0137</td><td align="left"><b>PUSH1</b> 0x00</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0139</td><td align="left"><b>PUSH2</b> 0x0100</td><td align="left" color="grey"></td></tr><tr><td align="left">0x013C</td><td align="left"><b>EXP</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x013D</td><td align="left"><b>DUP2</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x013E</td><td align="left"><b>SLOAD</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x013F</td><td align="left"><b>DUP2</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0140</td><td align="left"><b>PUSH20</b> 0xffffffffffffffffffffffffffffffffffffffff</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0155</td><td align="left"><b>MUL</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0156</td><td align="left"><b>NOT</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0157</td><td align="left"><b>AND</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0158</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0159</td><td align="left"><b>DUP4</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x015A</td><td align="left"><b>PUSH20</b> 0xffffffffffffffffffffffffffffffffffffffff</td><td align="left" color="grey"></td></tr><tr><td align="left">0x016F</td><td align="left"><b>AND</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0170</td><td align="left"><b>MUL</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0171</td><td align="left"><b>OR</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0172</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0173</td><td align="left"><b>SSTORE</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0174</td><td align="left"><b>POP</b></td><td align="left" color="grey"></td></tr></TABLE>
+    >, shape=box, color="red", fillcolor=white];
+  block_0x0238 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0238</B></TD></TR><tr><td align="left">0x023A let add_1536 := add(add_1530, fmPtr_511) // add=0xc3</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0258 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0258</B></TD></TR><tr><td align="left">0x0258 jump_label_0x258:</td></tr>
+<tr><td align="left">0x0259 jump_label_0x259:</td></tr>
+<tr><td align="left">0x0267 jump(0x00026c) // jump_label_0X00026C:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0273 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0273</B></TD></TR><tr><td align="left">0x0273 jump_label_0x273:</td></tr>
+<tr><td align="left">0x0276 let gt128 := lt(add_5, add_133)</td></tr>
+<tr><td align="left">0x0277 let zero_131 := iszero(gt128)</td></tr>
+<tr><td align="left">0x027C if zero_131 { // jump_label_0x00028d</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0258 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0258</B></TD></TR><tr><td align="left">0x0258 jump_label_0x258:</td></tr>
+<tr><td align="left">0x0259 jump_label_0x259:</td></tr>
+<tr><td align="left">0x0267 jump(0x00026c) // jump_label_0X00026C:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x01E5 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x01E5</B></TD></TR><tr><td align="left">0x01E5 jump_label_0x1e5:</td></tr>
+<tr><td align="left">0x01E8 let slot_129 := sload(0x05)</td></tr>
+<tr><td align="left">0x01EE let and_383 := and(0x01, and_383)</td></tr>
+<tr><td align="left">0x01EF let zero_513 := iszero(and_383)</td></tr>
+<tr><td align="left">0x01F3 let mul_130 := mul(0x0100, zero_513)</td></tr>
+<tr><td align="left">0x01F4 let sub_128 := sub(mul_130, 0x01)</td></tr>
+<tr><td align="left">0x01F5 let and_384 := and(sub_128, and_383)</td></tr>
+<tr><td align="left">0x01F9 let div255 := div(and_384, 0x02)</td></tr>
+<tr><td align="left">0x01FD mstore(0x00, 0x05)</td></tr>
+<tr><td align="left">0x0202 let khash_128 := keccak256(0x00, 0x20) // keccak256=0x05</td></tr>
+<tr><td align="left">0x0206 let add_1531 := add(0x1f, div255)</td></tr>
+<tr><td align="left">0x020A let div256 := div(add_1531, 0x20)</td></tr>
+<tr><td align="left">0x020C let add_1532 := add(0x36b6384b5eca791c62761152d0c79bb0604c104a5fb6f4eb0703f3154bb3db0, div256)</td></tr>
+<tr><td align="left">0x0211 let result128 := lt(0x1f, fmPtr_511) // result128</td></tr>
+<tr><td align="left">0x0216 if result128 { // jump_label_0x000228</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x023B [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x023B</B></TD></TR><tr><td align="left">0x023B jump_label_0x23b:</td></tr>
+<tr><td align="left">0x023E let gt256 := lt(add_137, add_390) // 0x0</td></tr>
+<tr><td align="left">0x023F let zero_260 := iszero(gt256)</td></tr>
+<tr><td align="left">0x0244 if zero_260 { // jump_label_0x000258</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0175 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0175</B></TD></TR><tr><td align="left">0x0175</td><td align="left"><b>JUMPDEST</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0176</td><td align="left"><b>PUSH1</b> 0x07</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0178</td><td align="left"><b>PUSH1</b> 0x00</td><td align="left" color="grey"></td></tr><tr><td align="left">0x017A</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x017B</td><td align="left"><b>SLOAD</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x017C</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x017D</td><td align="left"><b>PUSH2</b> 0x0100</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0180</td><td align="left"><b>EXP</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0181</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0182</td><td align="left"><b>DIV</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0183</td><td align="left"><b>PUSH1</b> 0xff</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0185</td><td align="left"><b>AND</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0186</td><td align="left"><b>PUSH1</b> 0xff</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0188</td><td align="left"><b>AND</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0189</td><td align="left"><b>PUSH1</b> 0x0a</td><td align="left" color="grey"></td></tr><tr><td align="left">0x018B</td><td align="left"><b>EXP</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x018C</td><td align="left"><b>PUSH5</b> 0x01a13b8600</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0192</td><td align="left"><b>MUL</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0193</td><td align="left"><b>PUSH1</b> 0x00</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0195</td><td align="left"><b>DUP2</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0196</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0197</td><td align="left"><b>SSTORE</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0198</td><td align="left"><b>POP</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0199</td><td align="left"><b>PUSH1</b> 0x00</td><td align="left" color="grey"></td></tr><tr><td align="left">0x019B</td><td align="left"><b>SLOAD</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x019C</td><td align="left"><b>PUSH1</b> 0x01</td><td align="left" color="grey"></td></tr><tr><td align="left">0x019E</td><td align="left"><b>PUSH1</b> 0x00</td><td align="left" color="grey"></td></tr><tr><td align="left">0x01A0</td><td align="left"><b>CALLER</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x01A1</td><td align="left"><b>PUSH20</b> 0xffffffffffffffffffffffffffffffffffffffff</td><td align="left" color="grey"></td></tr><tr><td align="left">0x01B6</td><td align="left"><b>AND</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x01B7</td><td align="left"><b>PUSH20</b> 0xffffffffffffffffffffffffffffffffffffffff</td><td align="left" color="grey"></td></tr><tr><td align="left">0x01CC</td><td align="left"><b>AND</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x01CD</td><td align="left"><b>DUP2</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x01CE</td><td align="left"><b>MSTORE</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x01CF</td><td align="left"><b>PUSH1</b> 0x20</td><td align="left" color="grey"></td></tr><tr><td align="left">0x01D1</td><td align="left"><b>ADD</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x01D2</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x01D3</td><td align="left"><b>DUP2</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x01D4</td><td align="left"><b>MSTORE</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x01D5</td><td align="left"><b>PUSH1</b> 0x20</td><td align="left" color="grey"></td></tr><tr><td align="left">0x01D7</td><td align="left"><b>ADD</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x01D8</td><td align="left"><b>PUSH1</b> 0x00</td><td align="left" color="grey"></td></tr><tr><td align="left">0x01DA</td><td align="left"><b>KECCAK256</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x01DB</td><td align="left"><b>DUP2</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x01DC</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x01DD</td><td align="left"><b>SSTORE</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x01DE</td><td align="left"><b>POP</b></td><td align="left" color="grey"></td></tr></TABLE>
+    >, shape=box, color="red", fillcolor=white];
+  block_0x026C [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x026C</B></TD></TR><tr><td align="left">0x026C jump_label_0x26c:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x00BA [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x00BA</B></TD></TR><tr><td align="left">0x00BA</td><td align="left"><b>JUMPDEST</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00BB</td><td align="left"><b>POP</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00BC</td><td align="left"><b>PUSH1</b> 0x40</td><td align="left" color="grey"></td></tr><tr><td align="left">0x00BE</td><td align="left"><b>DUP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00BF</td><td align="left"><b>MLOAD</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00C0</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00C1</td><td align="left"><b>DUP2</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00C2</td><td align="left"><b>ADD</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00C3</td><td align="left"><b>PUSH1</b> 0x40</td><td align="left" color="grey"></td></tr><tr><td align="left">0x00C5</td><td align="left"><b>MSTORE</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00C6</td><td align="left"><b>DUP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00C7</td><td align="left"><b>PUSH1</b> 0x05</td><td align="left" color="grey"></td></tr><tr><td align="left">0x00C9</td><td align="left"><b>DUP2</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00CA</td><td align="left"><b>MSTORE</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00CB</td><td align="left"><b>PUSH1</b> 0x20</td><td align="left" color="grey"></td></tr><tr><td align="left">0x00CD</td><td align="left"><b>ADD</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00CE</td><td align="left"><b>PUSH32</b> 0x312e302e30000000000000000000000000000000000000000000000000000000</td><td align="left" color="grey"></td></tr><tr><td align="left">0x00EF</td><td align="left"><b>DUP2</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00F0</td><td align="left"><b>MSTORE</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00F1</td><td align="left"><b>POP</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00F2</td><td align="left"><b>PUSH1</b> 0x06</td><td align="left" color="grey"></td></tr><tr><td align="left">0x00F4</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00F5</td><td align="left"><b>DUP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00F6</td><td align="left"><b>MLOAD</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00F7</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00F8</td><td align="left"><b>PUSH1</b> 0x20</td><td align="left" color="grey"></td></tr><tr><td align="left">0x00FA</td><td align="left"><b>ADD</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00FB</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x00FC</td><td align="left"><b>PUSH3</b> 0x000108</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0100</td><td align="left"><b>SWAP3</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0101</td><td align="left"><b>SWAP2</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0102</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0103</td><td align="left"><b>PUSH3</b> 0x0001e5</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0107</td><td align="left"><b>JUMP</b></td><td align="left" color="grey"></td></tr></TABLE>
+    >, shape=box, color="red", fillcolor=white];
+  block_0x012D [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x012D</B></TD></TR><tr><td align="left">0x012D</td><td align="left"><b>PUSH1</b> 0x00</td><td align="left" color="grey"></td></tr><tr><td align="left">0x012F</td><td align="left"><b>DUP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0130</td><td align="left"><b>REVERT</b></td><td align="left" color="grey"></td></tr></TABLE>
+    >, shape=box, color="red", fillcolor="#ff6380"];
+  block_0x0217 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0217</B></TD></TR><tr><td align="left">0x0218 let fmPtr_512 := mload(add_1530) // fmPtr_512</td></tr>
+<tr><td align="left">0x021B let not_129 := not(0xff)</td></tr>
+<tr><td align="left">0x021C let and_385 := and(not_129, fmPtr_512)</td></tr>
+<tr><td align="left">0x021F let add_1533 := add(fmPtr_511, fmPtr_511) // add=0x6</td></tr>
+<tr><td align="left">0x0220 let or_129 := or(add_1533, fmPtr_512)</td></tr>
+<tr><td align="left">0x0222 sstore(0x05, or_129)</td></tr>
+<tr><td align="left">0x0227 jump(0x000259) // jump_label_0X000259:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x027D [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x027D</B></TD></TR><tr><td align="left">0x0283 sstore(add_133, 0x00)</td></tr>
+<tr><td align="left">0x0287 let add_134 := add(0x01, add_133) // add=0x8a35acfbc15ff81a39ae7d344fd709f28e8600b4aa8c65c6b64bfe7fe36bd21b</td></tr>
+<tr><td align="left">0x028C jump(0x000273) // jump_label_0X000273:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x028D [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x028D</B></TD></TR><tr><td align="left">0x028D jump_label_0x28d:</td></tr>
+<tr><td align="left">0x0290 jump(0x000291) // jump_label_0X000291:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0291 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0291</B></TD></TR><tr><td align="left">0x0291 jump_label_0x291:</td></tr>
+<tr><td align="left">0x0293 jump(0x000268) // jump_label_0X000268:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0268 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0268</B></TD></TR><tr><td align="left">0x0268 jump_label_0x268:</td></tr>
+<tr><td align="left">0x026B jump(0x00006c) // jump_label_0X00006C:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0294 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0294</B></TD></TR><tr><td align="left">0x0294</td><td align="left"><b>JUMPDEST</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0295</td><td align="left"><b>PUSH2</b> 0x16b3</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0298</td><td align="left"><b>DUP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0299</td><td align="left"><b>PUSH3</b> 0x0002a4</td><td align="left" color="grey"></td></tr><tr><td align="left">0x029D</td><td align="left"><b>PUSH1</b> 0x00</td><td align="left" color="grey"></td></tr><tr><td align="left">0x029F</td><td align="left"><b>CODECOPY</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x02A0</td><td align="left"><b>PUSH1</b> 0x00</td><td align="left" color="grey"></td></tr><tr><td align="left">0x02A2</td><td align="left"><b>RETURN</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x02A3</td><td align="left"><b>STOP</b></td><td align="left" color="grey"><i>// unreachable</i></td></tr></TABLE>
+    >, shape=box, color="red", fillcolor="#a8ff82"];
+  block_0x0000 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0000</B></TD></TR><tr><td align="left">0x0004 mstore(0x40, fmPtr_1)</td></tr>
+<tr><td align="left">0x000E let exp1 := exp(0x0100, 0x14) // exp = 0x10000000000000000000000000000000000000000</td></tr>
+<tr><td align="left">0x0010 let slot_1 := sload(0x03)</td></tr>
+<tr><td align="left">0x0014 let mul_1 := mul(0xff, exp1) // mul = 0xff0000000000000000000000000000000000000000</td></tr>
+<tr><td align="left">0x0015 let not_1 := not(mul_1)</td></tr>
+<tr><td align="left">0x0016 let and_1 := and(not_1, slot_9)</td></tr>
+<tr><td align="left">0x0019 let zero_1 := iszero(0x00)</td></tr>
+<tr><td align="left">0x001A let zero_2 := iszero(zero_1)</td></tr>
+<tr><td align="left">0x001B let mul_2 := mul(zero_2, exp1) // mul = 0x0</td></tr>
+<tr><td align="left">0x001C let or_1 := or(zero_2, and_1)</td></tr>
+<tr><td align="left">0x001E sstore(0x03, and_1)</td></tr>
+<tr><td align="left">0x0023 let fmPtr_1 := mload(0x40) // fmPtr_1</td></tr>
+<tr><td align="left">0x0026 let add_1 := add(fmPtr_1, 0x40) // add=0xa0</td></tr>
+<tr><td align="left">0x0029 mstore(0x40, add_1)</td></tr>
+<tr><td align="left">0x002E mstore(fmPtr_1, fmPtr_2)</td></tr>
+<tr><td align="left">0x0031 let add_2 := add(0x20, fmPtr_1) // add=0x80</td></tr>
+<tr><td align="left">0x0054 mstore(add_2, fmPtr_3)</td></tr>
+<tr><td align="left">0x005A let fmPtr_2 := mload(fmPtr_1) // fmPtr_2</td></tr>
+<tr><td align="left">0x005E let add_3 := add(0x20, fmPtr_1) // add=0x80</td></tr>
+<tr><td align="left">0x006B jump(0x0001e5) // jump_label_0X0001E5:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0228 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0228</B></TD></TR><tr><td align="left">0x0228 jump_label_0x228:</td></tr>
+<tr><td align="left">0x022B let add_1534 := add(fmPtr_511, fmPtr_511) // add=0x6</td></tr>
+<tr><td align="left">0x022E let add_1535 := add(0x01, add_1534) // add=0x7</td></tr>
+<tr><td align="left">0x0230 sstore(0x05, add_1535)</td></tr>
+<tr><td align="left">0x0232 let zero_514 := iszero(fmPtr_511)</td></tr>
+<tr><td align="left">0x0237 if zero_514 { // jump_label_0x000259</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+  block_0x0108 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0108</B></TD></TR><tr><td align="left">0x0108</td><td align="left"><b>JUMPDEST</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0109</td><td align="left"><b>POP</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x010A</td><td align="left"><b>PUSH1</b> 0x12</td><td align="left" color="grey"></td></tr><tr><td align="left">0x010C</td><td align="left"><b>PUSH1</b> 0x07</td><td align="left" color="grey"></td></tr><tr><td align="left">0x010E</td><td align="left"><b>PUSH1</b> 0x00</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0110</td><td align="left"><b>PUSH2</b> 0x0100</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0113</td><td align="left"><b>EXP</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0114</td><td align="left"><b>DUP2</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0115</td><td align="left"><b>SLOAD</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0116</td><td align="left"><b>DUP2</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0117</td><td align="left"><b>PUSH1</b> 0xff</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0119</td><td align="left"><b>MUL</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x011A</td><td align="left"><b>NOT</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x011B</td><td align="left"><b>AND</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x011C</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x011D</td><td align="left"><b>DUP4</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x011E</td><td align="left"><b>PUSH1</b> 0xff</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0120</td><td align="left"><b>AND</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0121</td><td align="left"><b>MUL</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0122</td><td align="left"><b>OR</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0123</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0124</td><td align="left"><b>SSTORE</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0125</td><td align="left"><b>POP</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0126</td><td align="left"><b>CALLVALUE</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0127</td><td align="left"><b>ISZERO</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0128</td><td align="left"><b>PUSH3</b> 0x000131</td><td align="left" color="grey"></td></tr><tr><td align="left">0x012C</td><td align="left"><b>JUMPI</b></td><td align="left" color="grey"></td></tr></TABLE>
+    >, shape=box, color="red", fillcolor=white];
+  block_0x01DF [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x01DF</B></TD></TR><tr><td align="left">0x01DF</td><td align="left"><b>JUMPDEST</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x01E0</td><td align="left"><b>PUSH3</b> 0x000294</td><td align="left" color="grey"></td></tr><tr><td align="left">0x01E4</td><td align="left"><b>JUMP</b></td><td align="left" color="grey"></td></tr></TABLE>
+    >, shape=box, color="red", fillcolor=white];
+  block_0x0131 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x0131</B></TD></TR><tr><td align="left">0x0131</td><td align="left"><b>JUMPDEST</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0132</td><td align="left"><b>JUMPDEST</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0133</td><td align="left"><b>JUMPDEST</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0134</td><td align="left"><b>CALLER</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0135</td><td align="left"><b>PUSH1</b> 0x03</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0137</td><td align="left"><b>PUSH1</b> 0x00</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0139</td><td align="left"><b>PUSH2</b> 0x0100</td><td align="left" color="grey"></td></tr><tr><td align="left">0x013C</td><td align="left"><b>EXP</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x013D</td><td align="left"><b>DUP2</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x013E</td><td align="left"><b>SLOAD</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x013F</td><td align="left"><b>DUP2</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0140</td><td align="left"><b>PUSH20</b> 0xffffffffffffffffffffffffffffffffffffffff</td><td align="left" color="grey"></td></tr><tr><td align="left">0x0155</td><td align="left"><b>MUL</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0156</td><td align="left"><b>NOT</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0157</td><td align="left"><b>AND</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0158</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0159</td><td align="left"><b>DUP4</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x015A</td><td align="left"><b>PUSH20</b> 0xffffffffffffffffffffffffffffffffffffffff</td><td align="left" color="grey"></td></tr><tr><td align="left">0x016F</td><td align="left"><b>AND</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0170</td><td align="left"><b>MUL</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0171</td><td align="left"><b>OR</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0172</td><td align="left"><b>SWAP1</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0173</td><td align="left"><b>SSTORE</b></td><td align="left" color="grey"></td></tr><tr><td align="left">0x0174</td><td align="left"><b>POP</b></td><td align="left" color="grey"></td></tr></TABLE>
+    >, shape=box, color="red", fillcolor=white];
+  block_0x006C [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" align="left">
+<TR><TD ALIGN="CENTER"><B>0x006C</B></TD></TR><tr><td align="left">0x006C jump_label_0x6c:</td></tr>
+<tr><td align="left">0x0071 let fmPtr_513 := mload(0x40) // add_1</td></tr>
+<tr><td align="left">0x0074 let add_1537 := add(add_1, 0x40) // add=0xe0</td></tr>
+<tr><td align="left">0x0077 mstore(0x40, add_1537)</td></tr>
+<tr><td align="left">0x007C mstore(add_1, fmPtr_514)</td></tr>
+<tr><td align="left">0x007F let add_1538 := add(0x20, add_1) // add=0xc0</td></tr>
+<tr><td align="left">0x00A2 mstore(add_1538, 0x4245430000000000000000000000000000000000000000000000000000000000)</td></tr>
+<tr><td align="left">0x00A8 let fmPtr_514 := mload(add_1) // fmPtr_514</td></tr>
+<tr><td align="left">0x00AC let add_1539 := add(0x20, add_1) // add=0xc0</td></tr>
+<tr><td align="left">0x00B9 jump(0x0001e5) // jump_label_0X0001E5:</td></tr>
+</TABLE>
+    >, shape=box, color="green", fillcolor=white];
+
+          block_0x0258 -> block_0x026C[label = "true", color = "green"];
+
+          block_0x0291 -> block_0x0268[label = "internal_return", color = "green"];
+
+          block_0x0268 -> block_0x006C[label = "internal_return", color = "green"];
+
+          block_0x0217 -> block_0x0258[label = "true", color = "green"];
+
+          block_0x023B -> block_0x0258[label = "true", color = "green"];
+
+          block_0x023B -> block_0x0245[label = "false", color = "red"];
+
+          block_0x0000 -> block_0x01E5[label = "true", color = "green"];
+
+          block_0x01E5 -> block_0x0228[label = "true", color = "green"];
+
+          block_0x01E5 -> block_0x0217[label = "false", color = "red"];
+
+          block_0x026C -> block_0x0273[label = "continue", color = "red"];
+
+          block_0x006C -> block_0x01E5[label = "true", color = "green"];
+
+          block_0x0273 -> block_0x028D[label = "true", color = "green"];
+
+          block_0x0273 -> block_0x027D[label = "false", color = "red"];
+
+          block_0x027D -> block_0x0273[label = "backward_jump", color = "green"];
+
+          block_0x0228 -> block_0x0258[label = "true", color = "green"];
+
+          block_0x0228 -> block_0x0238[label = "false", color = "red"];
+
+          block_0x0238 -> block_0x023B[label = "continue", color = "red"];
+
+          block_0x0245 -> block_0x023B[label = "backward_jump", color = "green"];
+
+          block_0x028D -> block_0x0291[label = "true", color = "green"];
+
+}

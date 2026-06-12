@@ -1,0 +1,19 @@
+{
+  "chain": "demo",
+  "address": "dataset_front_running_eth_tx_order_dependence_minimal",
+  "contract_name": "eth_tx_order_dependence_minimal",
+  "compiler_version": "0.4.16",
+  "optimization_used": false,
+  "runs": 0,
+  "evm_version": "london",
+  "license_type": "Unknown",
+  "constructor_arguments": "",
+  "proxy": false,
+  "implementation": "",
+  "creation_tx_hash": "",
+  "bytecode_hash": "",
+  "source_files": [
+    "eth_tx_order_dependence_minimal.sol"
+  ],
+  "downloaded_at": "2026-06-08T17:42:16Z"
+}
