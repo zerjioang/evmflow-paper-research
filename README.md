@@ -35,3 +35,5 @@ Review detailed analysis data about our research of jump path abortion during th
 
 ## Additional experiments used during this reserach (unofficial)
 
+* `extra-dataset-experiemental`: dataset of contract with dynamic jumps
+* `ground-truth-evmlisa`: comparison with EVMlisa: Sound CFG generation
